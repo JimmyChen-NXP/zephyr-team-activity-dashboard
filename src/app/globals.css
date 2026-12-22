@@ -149,6 +149,122 @@ label span,
   border-color: rgba(255, 255, 255, 0.22);
 }
 
+.nxp-leaderboard-panel {
+  border-top: 2px solid var(--blue);
+}
+
+.nxp-leaderboard-header,
+.nxp-leaderboard-coverage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.nxp-leaderboard-header {
+  justify-content: space-between;
+  align-items: end;
+}
+
+.nxp-leaderboard-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  letter-spacing: -0.035em;
+}
+
+.nxp-leaderboard-header select {
+  margin-top: 6px;
+}
+
+.nxp-leaderboard-coverage {
+  align-items: baseline;
+  gap: 6px 12px;
+  color: var(--muted);
+}
+
+.nxp-leaderboard-coverage strong,
+.nxp-leaderboard-rank {
+  color: var(--blue);
+}
+
+.nxp-leaderboard-rank {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.nxp-share-chart {
+  margin: 0 0 20px;
+  padding: clamp(14px, 3vw, 24px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  align-items: center;
+  gap: 12px 24px;
+  background: #0c192a;
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+}
+
+.nxp-share-caption {
+  grid-column: 1 / -1;
+}
+
+.nxp-share-caption p {
+  margin: 6px 0 0;
+}
+
+.nxp-share-donut {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(100%, 224px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.nxp-share-donut > div {
+  display: grid;
+  place-content: center;
+  width: 73%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #0c192a;
+  text-align: center;
+}
+
+.nxp-share-donut strong {
+  font-size: 1.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.nxp-share-donut span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.nxp-share-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nxp-share-legend li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.nxp-share-legend strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.nxp-share-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
 .activity-page-link.active {
   background: linear-gradient(135deg, rgba(139, 92, 246, 0.34), rgba(56, 189, 248, 0.2));
   border-color: rgba(139, 92, 246, 0.5);

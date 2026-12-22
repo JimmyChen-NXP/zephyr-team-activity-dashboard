@@ -11,6 +11,7 @@ A snapshot-first internal dashboard for understanding issue, pull request, and r
 ## Features
 - CSV-backed team roster using [upstream_member.csv](upstream_member.csv)
 - Preset date ranges for 7, 30, and 90 days
+- NXP contributor leaderboard with original Zephyr Project ranks from [LFX Insights](https://insights.linuxfoundation.org/project/zep/contributors), filtered by roster GitHub login for 30, 90, or 365 days. The chart and table show each contributor's share of the listed NXP members' contributions for that period; the chart groups contributors outside the top six.
 - Cache-first refresh model with cached snapshots and explicit live refresh
 - Environment-based GitHub authentication via `.env.local`
 - Compact live-sync status with a lightweight GitHub connection test
@@ -27,6 +28,7 @@ A snapshot-first internal dashboard for understanding issue, pull request, and r
 6. If you change `GITHUB_TOKEN`, restart the dev server before re-testing the connection
 
 ## Operational notes
+- The NXP leaderboard snapshot is updated by scheduled or manually dispatched `collect-and-deploy.yml` runs. If multiple Insights profiles match the same roster login, the highest community rank is shown. If Insights is unavailable, the workflow keeps the last snapshot. For local development, run `npm run collect-nxp-leaderboard`; the snapshot is written to `public/snapshots/nxp-leaderboard.json`.
 - Normal page loads are cache-first and do not hit GitHub live unless `refresh=1` is requested.
 - Live GitHub collection uses a sampled search strategy to stay inside API limits.
 - Cached snapshots are stored in `.data/snapshots`.

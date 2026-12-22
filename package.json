@@ -14,7 +14,8 @@
     "aggregate-daily": "tsx scripts/aggregate-daily.ts",
     "check-queries": "tsx scripts/check-queries.ts",
     "seed-data": "bash scripts/seed-data.sh",
-    "collect-maintainers": "node scripts/collect-maintainers.mjs"
+    "collect-maintainers": "node scripts/collect-maintainers.mjs",
+    "collect-nxp-leaderboard": "tsx scripts/collect-nxp-leaderboard.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
