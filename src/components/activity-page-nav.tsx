@@ -15,7 +15,7 @@ const DEFAULT_FILTERS: DashboardFilters = {
 };
 
 type ActivityPageNavProps = {
-  currentView: DashboardView | "maintainers";
+  currentView: DashboardView | "maintainers" | "nxp-leaderboard";
   filters?: DashboardFilters;
 };
 
@@ -41,6 +41,13 @@ export function ActivityPageNav({ currentView, filters = DEFAULT_FILTERS }: Acti
         aria-current={currentView === "maintainers" ? "page" : undefined}
       >
         Maintainers
+      </a>
+      <a
+        href={withBasePath("/nxp-leaderboard")}
+        className={clsx("activity-page-link", currentView === "nxp-leaderboard" && "active")}
+        aria-current={currentView === "nxp-leaderboard" ? "page" : undefined}
+      >
+        NXP Leaderboard
       </a>
     </nav>
   );

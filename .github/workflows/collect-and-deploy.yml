@@ -136,6 +136,13 @@ jobs:
           DAILY_IN_DIR: _data/public
           SNAPSHOT_OUT_DIR: _data/public
 
+      - name: Collect NXP contributor rankings from LFX Insights
+        # Preserve the last snapshot if Insights is temporarily unavailable.
+        continue-on-error: true
+        run: npm run collect-nxp-leaderboard
+        env:
+          SNAPSHOT_OUT_DIR: _data/public
+
       - name: Push open-items.json + snapshots to data branch
         run: |
           if [ -d "_data/.git" ]; then
