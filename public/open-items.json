@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T12:43:25.461Z",
+  "collectedAt": "2026-12-22T13:09:20.296Z",
   "repos": [
     "zephyrproject-rtos/zephyr",
     "zephyrproject-rtos/west",
@@ -7,6 +7,80 @@
     "zephyrproject-rtos/hostap"
   ],
   "records": [
+    {
+      "type": "issue",
+      "id": 7091471047,
+      "number": 129991,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth / mbedtls: allow deferring psa_crypto_init() with CONFIG_MBEDTLS_INIT=n",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/129991",
+      "author": "yukistudent",
+      "assignees": [
+        "d3zd3z",
+        "ceolin",
+        "valeriosetti",
+        "tomi-font"
+      ],
+      "state": "open",
+      "createdAt": "2026-12-18T00:36:57Z",
+      "updatedAt": "2026-12-22T12:59:25Z",
+      "closedAt": null,
+      "labels": [
+        "area: Mbed TLS"
+      ]
+    },
+    {
+      "type": "issue",
+      "id": 7185187804,
+      "number": 130499,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: adc: ltc2451: accesses fail with I2C error while a conversion is in progress",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/130499",
+      "author": "dinhnamuet",
+      "assignees": [],
+      "state": "open",
+      "createdAt": "2026-12-22T12:57:33Z",
+      "updatedAt": "2026-12-22T12:57:33Z",
+      "closedAt": null,
+      "labels": []
+    },
+    {
+      "type": "issue",
+      "id": 7075244043,
+      "number": 129909,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "modules: mbedtls: ARCMWDT -Wcast-align build failure in tf-psa-crypto aes.c",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/129909",
+      "author": "M-Moawad",
+      "assignees": [
+        "M-Moawad"
+      ],
+      "state": "open",
+      "createdAt": "2026-12-17T10:21:49Z",
+      "updatedAt": "2026-12-22T12:57:30Z",
+      "closedAt": null,
+      "labels": [
+        "area: Toolchains",
+        "Regression",
+        "area: Mbed TLS",
+        "area: TF-PSA-Crypto"
+      ]
+    },
+    {
+      "type": "issue",
+      "id": 7185121738,
+      "number": 130497,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "dts: bindings: adc: ltc2451: binding lacks adc-controller and io-channel-cells",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/130497",
+      "author": "dinhnamuet",
+      "assignees": [],
+      "state": "open",
+      "createdAt": "2026-12-22T12:54:42Z",
+      "updatedAt": "2026-12-22T12:54:42Z",
+      "closedAt": null,
+      "labels": []
+    },
     {
       "type": "issue",
       "id": 5502849890,
@@ -329,28 +403,6 @@
       "closedAt": null,
       "labels": [
         "area: PTP"
-      ]
-    },
-    {
-      "type": "issue",
-      "id": 7091471047,
-      "number": 129991,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth / mbedtls: allow deferring psa_crypto_init() with CONFIG_MBEDTLS_INIT=n",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/129991",
-      "author": "yukistudent",
-      "assignees": [
-        "d3zd3z",
-        "ceolin",
-        "valeriosetti",
-        "tomi-font"
-      ],
-      "state": "open",
-      "createdAt": "2026-12-18T00:36:57Z",
-      "updatedAt": "2026-12-22T07:19:30Z",
-      "closedAt": null,
-      "labels": [
-        "area: Mbed TLS"
       ]
     },
     {
@@ -3113,31 +3165,6 @@
       "labels": [
         "area: Sensors",
         "Regression"
-      ]
-    },
-    {
-      "type": "issue",
-      "id": 7075244043,
-      "number": 129909,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "modules: mbedtls: ARCMWDT -Wcast-align build failure in tf-psa-crypto aes.c",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/129909",
-      "author": "M-Moawad",
-      "assignees": [
-        "d3zd3z",
-        "ceolin",
-        "valeriosetti",
-        "tomi-font"
-      ],
-      "state": "open",
-      "createdAt": "2026-12-17T10:21:49Z",
-      "updatedAt": "2026-12-18T09:12:03Z",
-      "closedAt": null,
-      "labels": [
-        "area: Toolchains",
-        "Regression",
-        "area: Mbed TLS",
-        "area: TF-PSA-Crypto"
       ]
     },
     {
@@ -12411,6 +12438,25 @@
       "labels": [
         "area: Bluetooth",
         "area: Bluetooth Controller"
+      ]
+    },
+    {
+      "type": "issue",
+      "id": 6180489044,
+      "number": 124420,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "ti,ina219: lsb-microamp is documented in µA but the driver uses units of 10 µA",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/issues/124420",
+      "author": "buildacubesat",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "state": "open",
+      "createdAt": "2026-11-03T10:13:01Z",
+      "updatedAt": "2026-11-29T00:12:34Z",
+      "closedAt": null,
+      "labels": [
+        "area: Sensors"
       ]
     },
     {
@@ -45220,6 +45266,1227 @@
     },
     {
       "type": "pr",
+      "id": 5910474392,
+      "number": 130109,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "subsys: net: ip: mgmt: avoid slow logging on workqueue event drops",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130109",
+      "author": "djiatsaf-st",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-18T16:04:22Z",
+      "updatedAt": "2026-12-22T13:04:14Z",
+      "mergedAt": null,
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "requestedReviewers": [
+        "jukkar",
+        "pdgendt",
+        "rlubos",
+        "maass-hamburg"
+      ],
+      "ciStatus": "pending",
+      "labels": [
+        "area: Networking",
+        "size: M"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4526436793,
+      "number": 119020,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "logging: Rework multi-domain logging and add IPC service frontend",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119020",
+      "author": "nordic-krch",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-09-14T12:39:47Z",
+      "updatedAt": "2026-12-22T13:04:14Z",
+      "mergedAt": null,
+      "assignees": [
+        "nordic-krch",
+        "dcpleung"
+      ],
+      "requestedReviewers": [
+        "d3zd3z",
+        "kartben",
+        "nashif",
+        "tpambor",
+        "kl-cruz",
+        "ithinuel",
+        "JordanYates",
+        "Vge0rge",
+        "sylvioalves",
+        "carlescufi",
+        "anangl",
+        "jakub-uC",
+        "ldab",
+        "dcpleung",
+        "nordicjm",
+        "nika-nordic",
+        "iuliana-prodan",
+        "bjarki-andreasen",
+        "lstnl",
+        "valeriosetti",
+        "magp-nordic",
+        "jaz1-nordic",
+        "tomi-font",
+        "mstasiaknordic"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Samples",
+        "area: Logging",
+        "area: Shell",
+        "platform: nRF",
+        "area: Tests",
+        "area: TF-M",
+        "area: Boards/SoCs",
+        "Release",
+        "AI-assisted",
+        "ai-review",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5948375896,
+      "number": 130283,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "boards: waveshare: add ESP32-C5-MINI-KIT",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130283",
+      "author": "squid55",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-21T08:47:45Z",
+      "updatedAt": "2026-12-22T13:03:20Z",
+      "mergedAt": null,
+      "assignees": [
+        "hongquan-prog"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "uLipe",
+        "marekmatej",
+        "LucasTambor",
+        "tmedicci",
+        "wmrsouza",
+        "hongquan-prog",
+        "raffarost"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "platform: ESP32",
+        "area: Boards/SoCs",
+        "platform: Waveshare",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5976487782,
+      "number": 130500,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Add ubx_evkalmab2",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130500",
+      "author": "perssonmagnus",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-22T13:03:18Z",
+      "updatedAt": "2026-12-22T13:05:04Z",
+      "mergedAt": null,
+      "assignees": [],
+      "requestedReviewers": [],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Flash",
+        "area: Counter",
+        "area: Tests",
+        "platform: u-blox",
+        "area: Boards/SoCs",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5828235603,
+      "number": 129506,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: counter: add the DesignWare APB RTC",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129506",
+      "author": "sudiiyengar-en",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T18:42:28Z",
+      "updatedAt": "2026-12-22T13:01:53Z",
+      "mergedAt": null,
+      "assignees": [
+        "nordic-krch"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "Holt-Sun",
+        "MaureenHelm",
+        "ehay64",
+        "sylvioalves",
+        "nordic-krch",
+        "VeijoPesonen",
+        "danieldegrasse",
+        "nordicjm",
+        "FelixWang47831",
+        "RupeshKumar-AlifSemi",
+        "AnttiKauppila",
+        "sudhir-alifsemi",
+        "silesh-alifsemi",
+        "petejohanson-adi"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Samples",
+        "area: Counter",
+        "area: Tests",
+        "area: Clock Control",
+        "area: Devicetree Binding",
+        "area: Boards/SoCs",
+        "platform: Alif Semiconductor",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5763501244,
+      "number": 129052,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "boards: mediatek: Genio EVK audio DSP targets and native SOF DMA bindings",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129052",
+      "author": "andrew-mtk",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-10T21:33:33Z",
+      "updatedAt": "2026-12-22T13:01:18Z",
+      "mergedAt": null,
+      "assignees": [
+        "aary-p"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "teburd",
+        "nashif",
+        "ycsin",
+        "sylvioalves",
+        "dcpleung",
+        "ffreimann-mtk",
+        "iuliana-prodan",
+        "hongquan-prog",
+        "mcuxted",
+        "aary-p"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: DMA",
+        "area: Devicetree Binding",
+        "area: Interrupt Controller",
+        "area: Boards/SoCs",
+        "Release",
+        "platform: MediaTek",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5971352557,
+      "number": 130462,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: sdhc: stm32: support missing stm32l4 definitions",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130462",
+      "author": "ExaltZephyr",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-22T08:38:21Z",
+      "updatedAt": "2026-12-22T13:00:52Z",
+      "mergedAt": null,
+      "assignees": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "requestedReviewers": [
+        "GeorgeCGV",
+        "erwango",
+        "etienne-lms",
+        "yangbolu1991",
+        "danieldegrasse",
+        "rgallaispou",
+        "gautierg-st",
+        "juickar",
+        "mathieuchopstm",
+        "lucien-nxp",
+        "djiatsaf-st"
+      ],
+      "ciStatus": "pending",
+      "labels": [
+        "platform: STM32",
+        "area: Disk Access",
+        "size: M"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5296633020,
+      "number": 125755,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: TBS: Fix several str buffer lengths and checks",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125755",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-13T13:50:05Z",
+      "updatedAt": "2026-12-22T12:59:23Z",
+      "mergedAt": null,
+      "assignees": [
+        "Thalley"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "koffes",
+        "larsgk",
+        "jhedberg",
+        "sjanc",
+        "fredrikdanebjer",
+        "asbjornsabo",
+        "alexsven",
+        "alxelax",
+        "niym-ot",
+        "jthm-ot"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Samples",
+        "area: Tests",
+        "area: Bluetooth Qualification",
+        "area: Bluetooth Audio",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5467826244,
+      "number": 126876,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "boards: 01studio: add initial Canaan K230 / 01Studio CanMV-K230 support",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126876",
+      "author": "zevorn",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-24T07:16:32Z",
+      "updatedAt": "2026-12-22T12:58:57Z",
+      "mergedAt": null,
+      "assignees": [
+        "fkokosinski"
+      ],
+      "requestedReviewers": [
+        "mbolivar",
+        "kartben",
+        "teburd",
+        "mgielda",
+        "nashif",
+        "andyross",
+        "npitre",
+        "ycsin",
+        "VynDragon",
+        "kgugala",
+        "MaureenHelm",
+        "tgorochowik",
+        "katsuster",
+        "kylebonnici",
+        "stephanosio",
+        "sylvioalves",
+        "fkokosinski",
+        "dcpleung",
+        "maass-hamburg",
+        "hongquan-prog",
+        "meijemac",
+        "lstnl",
+        "rruuaanng",
+        "AFOliveira"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: UART",
+        "area: RISCV",
+        "area: Devicetree",
+        "area: Timer",
+        "area: Devicetree Binding",
+        "area: MAINTAINER File",
+        "area: Boards/SoCs",
+        "platforms: RISCV",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5963476499,
+      "number": 130424,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "net: lib: coap: notify from the registration's interface",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130424",
+      "author": "serges147",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:46:04Z",
+      "updatedAt": "2026-12-22T12:58:07Z",
+      "mergedAt": null,
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "jukkar",
+        "pdgendt",
+        "rlubos",
+        "maass-hamburg",
+        "iuliana-prodan"
+      ],
+      "ciStatus": "pending",
+      "labels": [
+        "area: Networking",
+        "area: Samples",
+        "area: Tests",
+        "area: Sockets",
+        "Release",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5623852436,
+      "number": 128157,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Add support for gd32h73x_75x and the GD32H759I/H75EY-EVAL boards",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128157",
+      "author": "jianpingwu1",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-03T09:39:01Z",
+      "updatedAt": "2026-12-22T12:57:48Z",
+      "mergedAt": null,
+      "assignees": [
+        "soburi"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "soburi",
+        "ycsin",
+        "sylvioalves",
+        "gmarull",
+        "Albort12138",
+        "rghaddab",
+        "danieldegrasse",
+        "dcpleung",
+        "cameled",
+        "de-nordic",
+        "hongquan-prog",
+        "lucien-nxp"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Flash",
+        "area: Clock Control",
+        "area: Devicetree Binding",
+        "area: Interrupt Controller",
+        "manifest",
+        "manifest-hal_gigadevice",
+        "area: Pinctrl",
+        "platform: GD32",
+        "area: Boards/SoCs",
+        "area: Reset",
+        "ai-review",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5972960850,
+      "number": 130478,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "native simulator: make (un)abaliable kconfig options in sysbuild tree",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130478",
+      "author": "aescolar",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-22T10:03:27Z",
+      "updatedAt": "2026-12-22T12:57:47Z",
+      "mergedAt": null,
+      "assignees": [
+        "aescolar"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "tpambor",
+        "Thalley",
+        "tejlmand",
+        "sylvioalves",
+        "nordicjm"
+      ],
+      "ciStatus": "pending",
+      "labels": [
+        "area: native port",
+        "area: Boards/SoCs",
+        "size: M"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5976324004,
+      "number": 130498,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "tests: kernel: usage: don't expect the CPU average to drop",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130498",
+      "author": "adriansliwa",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-22T12:55:01Z",
+      "updatedAt": "2026-12-22T12:56:41Z",
+      "mergedAt": null,
+      "assignees": [
+        "npitre",
+        "peter-mitsis"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "andyross",
+        "npitre",
+        "ceolin",
+        "cfriedt",
+        "Mattemagikern",
+        "TaiJuWu",
+        "dcpleung",
+        "peter-mitsis"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Kernel",
+        "area: Tests",
+        "size: S"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 3883759723,
+      "number": 111511,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: BAP: BSNK: Shell: Auto-sync to broadcasts",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/111511",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-06-17T13:15:11Z",
+      "updatedAt": "2026-12-22T12:56:25Z",
+      "mergedAt": null,
+      "assignees": [],
+      "requestedReviewers": [],
+      "ciStatus": null,
+      "labels": [
+        "ai-review"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4873985109,
+      "number": 122351,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: adc: esp32: Add PM support",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122351",
+      "author": "raffarost",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-10-15T13:24:00Z",
+      "updatedAt": "2026-12-22T12:56:24Z",
+      "mergedAt": null,
+      "assignees": [
+        "sylvioalves"
+      ],
+      "requestedReviewers": [
+        "uLipe",
+        "jsbatch",
+        "marekmatej",
+        "anangl",
+        "LucasTambor",
+        "zephyrbot",
+        "wmrsouza",
+        "ZhaoxiangJin"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: ADC",
+        "platform: ESP32",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5688500036,
+      "number": 128470,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: TBS: Split bt_tbs_in_uri",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128470",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-07T09:24:55Z",
+      "updatedAt": "2026-12-22T12:56:19Z",
+      "mergedAt": null,
+      "assignees": [
+        "Thalley"
+      ],
+      "requestedReviewers": [
+        "koffes",
+        "larsgk",
+        "jhedberg",
+        "sjanc",
+        "fredrikdanebjer",
+        "asbjornsabo",
+        "alexsven",
+        "niym-ot",
+        "jthm-ot"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth Audio",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5647115581,
+      "number": 128286,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: ISO: Rename advanced to test_param",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128286",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-04T13:12:06Z",
+      "updatedAt": "2026-12-22T12:55:30Z",
+      "mergedAt": null,
+      "assignees": [
+        "Thalley"
+      ],
+      "requestedReviewers": [
+        "cvinayak",
+        "rugeGerritsen"
+      ],
+      "ciStatus": "pending",
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth ISO",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 3497737477,
+      "number": 106913,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: can: ti_mcan: initial support",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/106913",
+      "author": "natto1784",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-04-07T12:11:06Z",
+      "updatedAt": "2026-12-22T12:55:08Z",
+      "mergedAt": null,
+      "assignees": [
+        "henrikbrixandersen"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "carlocaione",
+        "npitre",
+        "henrikbrixandersen",
+        "alexanderwachter",
+        "bogdanovs",
+        "sylvioalves",
+        "martinjaeger",
+        "JiafeiPan",
+        "Kronosblaster",
+        "str4t0m",
+        "vaishnavachath",
+        "dnltz",
+        "jpanisbl",
+        "Sunil-Hegde",
+        "gramsay0",
+        "william-tang914",
+        "soumya-TI"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Tests",
+        "area: CAN",
+        "area: Devicetree Binding",
+        "area: ARM64",
+        "platform: TI K3",
+        "area: Boards/SoCs",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5878928367,
+      "number": 129870,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: sensor: nuvoton: add NPCM tachometer driver",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129870",
+      "author": "kevinwang821020",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-17T03:15:20Z",
+      "updatedAt": "2026-12-22T12:54:52Z",
+      "mergedAt": null,
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "requestedReviewers": [
+        "avisconti",
+        "kartben",
+        "teburd",
+        "maxdog988",
+        "jeppenodgaard",
+        "MaureenHelm",
+        "yperess",
+        "sylvioalves",
+        "danieldegrasse",
+        "nordicjm",
+        "MulinChao",
+        "ubieda",
+        "keith-zephyr",
+        "ChiHuaL",
+        "tristan-google",
+        "asemjonovs",
+        "alvsun",
+        "TomChang19",
+        "amaoz123"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Sensors",
+        "area: Clock Control",
+        "area: Devicetree Binding",
+        "platform: Nuvoton NPCX",
+        "platform: Nuvoton NPCM",
+        "area: Boards/SoCs",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5840528164,
+      "number": 129560,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "modules: tf-m: nordic: dispatch the MRAMC IOCTL services",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129560",
+      "author": "rob-robinson-14",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-15T09:46:15Z",
+      "updatedAt": "2026-12-22T12:54:10Z",
+      "mergedAt": null,
+      "assignees": [
+        "d3zd3z",
+        "tomi-font"
+      ],
+      "requestedReviewers": [
+        "d3zd3z",
+        "tpambor",
+        "ithinuel",
+        "JordanYates",
+        "Vge0rge",
+        "valeriosetti"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: TF-M",
+        "size: S"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5049680596,
+      "number": 123790,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Add CC2340R53 SoC and board variants",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123790",
+      "author": "LarsMorstadTI",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-10-28T11:26:04Z",
+      "updatedAt": "2026-12-22T12:53:39Z",
+      "mergedAt": null,
+      "assignees": [
+        "nordic-krch"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "glneo",
+        "Holt-Sun",
+        "bogdanovs",
+        "sylvioalves",
+        "nordic-krch",
+        "vaishnavachath",
+        "ssekar15",
+        "FelixWang47831",
+        "jpanisbl",
+        "d-philpot",
+        "Aman-Lachhiramka-ti"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Samples",
+        "area: Counter",
+        "platform: TI",
+        "manifest",
+        "manifest-hal_ti",
+        "platform: TI SimpleLink",
+        "area: Boards/SoCs",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5013498530,
+      "number": 123522,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: GATT: Fix the database hash racing database changes",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123522",
+      "author": "jhedberg",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-10-26T07:09:17Z",
+      "updatedAt": "2026-12-22T12:53:30Z",
+      "mergedAt": null,
+      "assignees": [
+        "jhedberg"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "Thalley",
+        "cvinayak",
+        "sjanc",
+        "hermabe",
+        "alxelax",
+        "lylezhu2012",
+        "zhongzhijie1",
+        "KyraLengfeld",
+        "sreeramIfx"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Tests",
+        "area: Bluetooth Host",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5276089184,
+      "number": 125612,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "tests: bluetooth: gatt: Test the database hash racing database changes",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125612",
+      "author": "jhedberg",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-11-12T10:56:43Z",
+      "updatedAt": "2026-12-22T12:52:14Z",
+      "mergedAt": null,
+      "assignees": [],
+      "requestedReviewers": [],
+      "ciStatus": "failure",
+      "labels": [
+        "In progress"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4142866511,
+      "number": 114703,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: CCP: Server: Add missing TBS error handling",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/114703",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-07-27T13:36:49Z",
+      "updatedAt": "2026-12-22T12:50:45Z",
+      "mergedAt": null,
+      "assignees": [
+        "Thalley"
+      ],
+      "requestedReviewers": [
+        "koffes",
+        "larsgk",
+        "jhedberg",
+        "sjanc",
+        "fredrikdanebjer",
+        "asbjornsabo",
+        "alexsven",
+        "ciascai",
+        "niym-ot",
+        "jthm-ot"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth Audio",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5976188274,
+      "number": 130496,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "boards: heltec: heltec_t114_v2: enable DC/DC and describe battery divider",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130496",
+      "author": "yeraylois",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-22T12:48:12Z",
+      "updatedAt": "2026-12-22T12:50:21Z",
+      "mergedAt": null,
+      "assignees": [
+        "nashif"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "sylvioalves",
+        "nordicjm",
+        "iuliana-prodan"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "Release",
+        "size: M"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4484398749,
+      "number": 118609,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: Classic: Support SCO voice over HCI feature",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118609",
+      "author": "lylezhu2012",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-09-09T11:32:28Z",
+      "updatedAt": "2026-12-22T12:48:38Z",
+      "mergedAt": null,
+      "assignees": [
+        "jhedberg"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "teburd",
+        "nashif",
+        "manuargue",
+        "henrikbrixandersen",
+        "Holt-Sun",
+        "chengkai15",
+        "cvinayak",
+        "bperseghetti",
+        "sjanc",
+        "makeshi",
+        "mmahadevan108",
+        "rugeGerritsen",
+        "JiafeiPan",
+        "zephyrbot",
+        "zejiang0jason",
+        "axelnxp",
+        "MarkWangChinese",
+        "alxelax",
+        "PetervdPerk-NXP",
+        "KyraLengfeld",
+        "sreeramIfx",
+        "HoZHel",
+        "MaochenWang1",
+        "lucien-nxp",
+        "gzh-terry",
+        "MerinMGeorge"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Bluetooth",
+        "area: Samples",
+        "platform: NXP",
+        "area: Tests",
+        "area: Bluetooth Host",
+        "area: Bluetooth HCI",
+        "area: Bluetooth ISO",
+        "area: Bluetooth Classic",
+        "Release",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 2897357694,
+      "number": 97191,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "tests: Bluetooth: CAP: Handover sample test",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/97191",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2025-10-08T12:55:09Z",
+      "updatedAt": "2026-12-22T12:48:34Z",
+      "mergedAt": null,
+      "assignees": [
+        "Thalley",
+        "aescolar"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "koffes",
+        "larsgk",
+        "jhedberg",
+        "Tronil",
+        "cvinayak",
+        "tejlmand",
+        "sjanc",
+        "carlescufi",
+        "fredrikdanebjer",
+        "asbjornsabo",
+        "alexsven",
+        "thoh-ot",
+        "erbr-ot",
+        "wopu-ot",
+        "ciascai",
+        "niym-ot",
+        "jthm-ot"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Samples",
+        "area: Tests",
+        "area: Bluetooth Controller",
+        "area: Bluetooth Audio",
+        "platform: nRF BSIM",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4029452377,
+      "number": 113234,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "IRQ subsys Multi-Level interrupts for ESP32",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/113234",
+      "author": "marekmatej",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-07-10T12:52:03Z",
+      "updatedAt": "2026-12-22T12:47:23Z",
+      "mergedAt": null,
+      "assignees": [
+        "tejlmand"
+      ],
+      "requestedReviewers": [
+        "mbolivar",
+        "dbaluta",
+        "avisconti",
+        "kartben",
+        "teburd",
+        "mgielda",
+        "nashif",
+        "andyross",
+        "soburi",
+        "npitre",
+        "ceolin",
+        "fabiobaltieri",
+        "henrikbrixandersen",
+        "tpambor",
+        "jhol",
+        "thedjnK",
+        "ycsin",
+        "pdgendt",
+        "VynDragon",
+        "Holt-Sun",
+        "kgugala",
+        "jeppenodgaard",
+        "ithinuel",
+        "uLipe",
+        "MaureenHelm",
+        "ngphibang",
+        "jsbatch",
+        "tgorochowik",
+        "katsuster",
+        "yperess",
+        "alexanderwachter",
+        "lmajewski",
+        "jfischer-no",
+        "kylebonnici",
+        "simonguinot",
+        "roma-jam",
+        "nordic-krch",
+        "anangl",
+        "yvesll",
+        "martinjaeger",
+        "loicpoulain",
+        "fkokosinski",
+        "yangbolu1991",
+        "LucasTambor",
+        "mariopaja",
+        "danieldegrasse",
+        "str4t0m",
+        "dnltz",
+        "dcpleung",
+        "wmrsouza",
+        "nordicjm",
+        "TomasBarakNXP",
+        "AidenHu",
+        "MarkWangChinese",
+        "josuah",
+        "maass-hamburg",
+        "avolmat-st",
+        "ClaCodes",
+        "ubieda",
+        "iuliana-prodan",
+        "RuoshanShi",
+        "FelixWang47831",
+        "hongquan-prog",
+        "KATE-WANG-NXP",
+        "bjarki-andreasen",
+        "meijemac",
+        "lstnl",
+        "tristan-google",
+        "asemjonovs",
+        "rruuaanng",
+        "zacck",
+        "tmon-nordic",
+        "ZhaoxiangJin",
+        "mcuxted",
+        "AFOliveira",
+        "TomasGalbickaNXP",
+        "raffarost",
+        "william-tang914",
+        "lucien-nxp",
+        "Peterson-Brett"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: ADC",
+        "area: Build System",
+        "area: USB",
+        "area: Samples",
+        "area: RISCV",
+        "area: Tests",
+        "area: Architectures",
+        "area: CAN",
+        "platform: ESP32",
+        "area: Devicetree Binding",
+        "area: Interrupt Controller",
+        "manifest",
+        "manifest-hal_espressif",
+        "DNM (manifest)",
+        "area: Boards/SoCs",
+        "platforms: RISCV",
+        "area: Pulse IO",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5737585796,
+      "number": 128853,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: ATT: Clamp result of bt_att_get_max_notify_size",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128853",
+      "author": "Thalley",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-09T16:22:48Z",
+      "updatedAt": "2026-12-22T12:46:57Z",
+      "mergedAt": null,
+      "assignees": [
+        "jhedberg"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "cvinayak",
+        "sjanc",
+        "hermabe",
+        "alxelax",
+        "lylezhu2012",
+        "KyraLengfeld",
+        "sreeramIfx"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Tests",
+        "area: Bluetooth Host",
+        "size: M"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5874634065,
+      "number": 129849,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: dma: stm32: clear the bursts of a stream in direct mode",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129849",
+      "author": "benedekkupper",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-16T21:33:49Z",
+      "updatedAt": "2026-12-22T12:46:13Z",
+      "mergedAt": null,
+      "assignees": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "requestedReviewers": [
+        "teburd",
+        "GeorgeCGV",
+        "erwango",
+        "etienne-lms",
+        "rgallaispou",
+        "gautierg-st",
+        "juickar",
+        "mcuxted",
+        "djiatsaf-st"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: DMA",
+        "platform: STM32",
+        "size: S"
+      ]
+    },
+    {
+      "type": "pr",
       "id": 5005685677,
       "number": 123488,
       "repo": "zephyrproject-rtos/zephyr",
@@ -45229,13 +46496,14 @@
       "state": "open",
       "isDraft": false,
       "createdAt": "2026-10-25T14:38:59Z",
-      "updatedAt": "2026-12-22T12:39:52Z",
+      "updatedAt": "2026-12-22T12:45:23Z",
       "mergedAt": null,
       "assignees": [
         "jhedberg"
       ],
       "requestedReviewers": [
         "nashif",
+        "Thalley",
         "chengkai15",
         "cvinayak",
         "sjanc",
@@ -45244,6 +46512,7 @@
         "MarkWangChinese",
         "alxelax",
         "lylezhu2012",
+        "zhongzhijie1",
         "KyraLengfeld",
         "sreeramIfx",
         "gzh-terry"
@@ -45254,6 +46523,315 @@
         "area: Tests",
         "area: Bluetooth Host",
         "area: Bluetooth Classic",
+        "ai-review",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4799644712,
+      "number": 121710,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "gpio: Unity builds and fast GPIO sample",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121710",
+      "author": "teburd",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-10-09T11:13:55Z",
+      "updatedAt": "2026-12-22T12:45:00Z",
+      "mergedAt": null,
+      "assignees": [
+        "tejlmand"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "henrikbrixandersen",
+        "tejlmand",
+        "dnltz",
+        "nordicjm",
+        "JarmouniA",
+        "57300"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: GPIO",
+        "area: Build System",
+        "area: Samples",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4596177948,
+      "number": 119863,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Performance Event Subsystem for Zephyr",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119863",
+      "author": "wearyzen",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-09-21T21:12:51Z",
+      "updatedAt": "2026-12-22T12:44:59Z",
+      "mergedAt": null,
+      "assignees": [
+        "nashif"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "teburd",
+        "nashif",
+        "carlocaione",
+        "npitre",
+        "henrikbrixandersen",
+        "MaureenHelm",
+        "stephanosio",
+        "carlescufi",
+        "gmarull",
+        "JiafeiPan",
+        "zephyrbot",
+        "dcpleung",
+        "JarmouniA",
+        "iuliana-prodan",
+        "mrkhldn",
+        "peter-mitsis"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Samples",
+        "area: Debugging",
+        "area: Tests",
+        "area: Architectures",
+        "area: ARM64",
+        "area: Documentation Infrastructure",
+        "area: Benchmarks",
+        "area: MAINTAINER File",
+        "Release",
+        "ai-review",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5873266262,
+      "number": 129824,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: ieee802154: cc13xx_cc26xx: Extend the ACK wait for all L2s",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129824",
+      "author": "philljolly",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-16T20:11:24Z",
+      "updatedAt": "2026-12-22T12:44:21Z",
+      "mergedAt": null,
+      "assignees": [
+        "glneo",
+        "vaishnavachath",
+        "soumya-TI"
+      ],
+      "requestedReviewers": [
+        "jadonk",
+        "cfriedt",
+        "jukkar",
+        "glneo",
+        "bogdanovs",
+        "rlubos",
+        "Ayush1325",
+        "ankuns",
+        "jpanisbl",
+        "soumya-TI"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: IEEE 802.15.4",
+        "platform: TI SimpleLink",
+        "size: S"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5928744518,
+      "number": 130206,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "drivers: net: nsos: implement shutdown",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130206",
+      "author": "benedekkupper",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-19T21:47:12Z",
+      "updatedAt": "2026-12-22T12:43:52Z",
+      "mergedAt": null,
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "mniestroj",
+        "rlubos",
+        "maass-hamburg"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: Networking",
+        "area: Tests",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5713092818,
+      "number": 128671,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "soc: espressif: pm: Remove automatic pad hold on deep sleep",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128671",
+      "author": "raffarost",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:01:00Z",
+      "updatedAt": "2026-12-22T12:43:09Z",
+      "mergedAt": null,
+      "assignees": [
+        "sylvioalves"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "uLipe",
+        "marekmatej",
+        "gmarull",
+        "LucasTambor",
+        "dnltz",
+        "wmrsouza",
+        "nordicjm",
+        "iuliana-prodan",
+        "lucien-nxp"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: GPIO",
+        "area: Samples",
+        "DNM",
+        "platform: ESP32",
+        "area: Devicetree Binding",
+        "area: Pinctrl",
+        "area: Boards/SoCs",
+        "Release",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 4455265663,
+      "number": 118404,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "tests: bluetooth: classic: bumble: add RFCOMM tests",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118404",
+      "author": "lylezhu2012",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-09-06T08:21:16Z",
+      "updatedAt": "2026-12-22T12:43:05Z",
+      "mergedAt": null,
+      "assignees": [
+        "lylezhu2012"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "chengkai15",
+        "MarkWangChinese",
+        "gzh-terry"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Tests",
+        "area: Bluetooth Classic",
+        "size: XL"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5624336740,
+      "number": 128162,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: Classic: Isolate ACL and SCO connection completions",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128162",
+      "author": "lylezhu2012",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-03T10:09:30Z",
+      "updatedAt": "2026-12-22T12:41:55Z",
+      "mergedAt": null,
+      "assignees": [
+        "jhedberg"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "Thalley",
+        "cvinayak",
+        "sjanc",
+        "makeshi",
+        "MarkWangChinese",
+        "alxelax",
+        "KyraLengfeld",
+        "sreeramIfx",
+        "gzh-terry"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Tests",
+        "area: Bluetooth Host",
+        "area: Bluetooth Classic",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
+      "id": 5938249012,
+      "number": 130243,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "Bluetooth: Host: Always run the TX processor in its own thread",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130243",
+      "author": "jhedberg",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-20T16:48:43Z",
+      "updatedAt": "2026-12-22T12:41:14Z",
+      "mergedAt": null,
+      "assignees": [
+        "jhedberg"
+      ],
+      "requestedReviewers": [
+        "kartben",
+        "nashif",
+        "Thalley",
+        "cvinayak",
+        "sjanc",
+        "sylvioalves",
+        "erwango",
+        "asm5878",
+        "hermabe",
+        "nordicjm",
+        "alxelax",
+        "lylezhu2012",
+        "zhongzhijie1",
+        "iuliana-prodan",
+        "KyraLengfeld",
+        "sreeramIfx",
+        "HoZHel",
+        "mathieuchopstm",
+        "vtardy-st"
+      ],
+      "ciStatus": "failure",
+      "labels": [
+        "area: Bluetooth",
+        "area: Samples",
+        "platform: STM32",
+        "area: Bluetooth Host",
+        "area: Boards/SoCs",
+        "Release",
         "ai-review",
         "size: L"
       ]
@@ -45276,40 +46854,6 @@
       "ciStatus": "pending",
       "labels": [
         "In progress"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 4142866511,
-      "number": 114703,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: CCP: Server: Add missing TBS error handling",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/114703",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-07-27T13:36:49Z",
-      "updatedAt": "2026-12-22T12:38:57Z",
-      "mergedAt": null,
-      "assignees": [
-        "Thalley"
-      ],
-      "requestedReviewers": [
-        "koffes",
-        "larsgk",
-        "jhedberg",
-        "fredrikdanebjer",
-        "asbjornsabo",
-        "alexsven",
-        "niym-ot",
-        "jthm-ot"
-      ],
-      "ciStatus": "pending",
-      "labels": [
-        "area: Bluetooth",
-        "area: Bluetooth Audio",
-        "ai-review",
-        "size: M"
       ]
     },
     {
@@ -45365,36 +46909,6 @@
         "area: Reset",
         "manifest-hal_py32",
         "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5972960850,
-      "number": 130478,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "native simulator: make (un)abaliable kconfig options in sysbuild tree",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130478",
-      "author": "aescolar",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-22T10:03:27Z",
-      "updatedAt": "2026-12-22T12:38:25Z",
-      "mergedAt": null,
-      "assignees": [
-        "aescolar"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "tpambor",
-        "Thalley",
-        "tejlmand",
-        "sylvioalves"
-      ],
-      "ciStatus": "pending",
-      "labels": [
-        "area: native port",
-        "area: Boards/SoCs",
-        "size: M"
       ]
     },
     {
@@ -45505,7 +47019,7 @@
         "ZhaoxiangJin",
         "jacob-wienecke-nxp"
       ],
-      "ciStatus": "pending",
+      "ciStatus": null,
       "labels": [
         "area: SPI",
         "platform: NXP",
@@ -45867,36 +47381,6 @@
     },
     {
       "type": "pr",
-      "id": 5647115581,
-      "number": 128286,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: ISO: Rename advanced to test_param",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128286",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-04T13:12:06Z",
-      "updatedAt": "2026-12-22T12:30:56Z",
-      "mergedAt": null,
-      "assignees": [
-        "Thalley"
-      ],
-      "requestedReviewers": [
-        "jhedberg",
-        "cvinayak",
-        "rugeGerritsen",
-        "ciascai"
-      ],
-      "ciStatus": "pending",
-      "labels": [
-        "area: Bluetooth",
-        "area: Bluetooth ISO",
-        "ai-review",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5960195743,
       "number": 130378,
       "repo": "zephyrproject-rtos/zephyr",
@@ -45972,51 +47456,9 @@
         "niym-ot",
         "jthm-ot"
       ],
-      "ciStatus": "pending",
+      "ciStatus": null,
       "labels": [
         "area: Bluetooth",
-        "area: Bluetooth Audio",
-        "ai-review",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5296633020,
-      "number": 125755,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: TBS: Fix several str buffer lengths and checks",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125755",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-11-13T13:50:05Z",
-      "updatedAt": "2026-12-22T12:30:22Z",
-      "mergedAt": null,
-      "assignees": [
-        "Thalley"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "koffes",
-        "larsgk",
-        "jhedberg",
-        "sjanc",
-        "fredrikdanebjer",
-        "asbjornsabo",
-        "alexsven",
-        "ciascai",
-        "alxelax",
-        "niym-ot",
-        "jthm-ot"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Samples",
-        "area: Tests",
-        "area: Bluetooth Qualification",
         "area: Bluetooth Audio",
         "ai-review",
         "size: L"
@@ -46147,128 +47589,13 @@
         "juickar",
         "djiatsaf-st"
       ],
-      "ciStatus": "pending",
+      "ciStatus": null,
       "labels": [
         "area: USB",
         "platform: STM32",
         "area: USB-C",
         "area: Boards/SoCs",
         "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5938249012,
-      "number": 130243,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: Host: Always run the TX processor in its own thread",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130243",
-      "author": "jhedberg",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-20T16:48:43Z",
-      "updatedAt": "2026-12-22T12:29:04Z",
-      "mergedAt": null,
-      "assignees": [
-        "jhedberg"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "Thalley",
-        "cvinayak",
-        "sjanc",
-        "sylvioalves",
-        "erwango",
-        "asm5878",
-        "hermabe",
-        "nordicjm",
-        "alxelax",
-        "lylezhu2012",
-        "iuliana-prodan",
-        "KyraLengfeld",
-        "sreeramIfx",
-        "HoZHel",
-        "mathieuchopstm",
-        "vtardy-st"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Samples",
-        "platform: STM32",
-        "area: Bluetooth Host",
-        "area: Boards/SoCs",
-        "Release",
-        "ai-review",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5688500036,
-      "number": 128470,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: TBS: Split bt_tbs_in_uri",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128470",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-07T09:24:55Z",
-      "updatedAt": "2026-12-22T12:28:46Z",
-      "mergedAt": null,
-      "assignees": [
-        "Thalley"
-      ],
-      "requestedReviewers": [
-        "koffes",
-        "larsgk",
-        "jhedberg",
-        "sjanc",
-        "fredrikdanebjer",
-        "asbjornsabo",
-        "alexsven",
-        "ciascai",
-        "niym-ot",
-        "jthm-ot"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Bluetooth Audio",
-        "ai-review",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 4455265663,
-      "number": 118404,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "tests: bluetooth: classic: bumble: add RFCOMM tests",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118404",
-      "author": "lylezhu2012",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-09-06T08:21:16Z",
-      "updatedAt": "2026-12-22T12:27:58Z",
-      "mergedAt": null,
-      "assignees": [
-        "lylezhu2012"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "jhedberg",
-        "chengkai15",
-        "MarkWangChinese",
-        "gzh-terry"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Tests",
-        "area: Bluetooth Classic",
-        "size: XL"
       ]
     },
     {
@@ -46311,41 +47638,6 @@
         "area: UUID",
         "ai-review",
         "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5737585796,
-      "number": 128853,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: ATT: Clamp result of bt_att_get_max_notify_size",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128853",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-09T16:22:48Z",
-      "updatedAt": "2026-12-22T12:27:35Z",
-      "mergedAt": null,
-      "assignees": [
-        "jhedberg"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "jhedberg",
-        "cvinayak",
-        "sjanc",
-        "hermabe",
-        "alxelax",
-        "lylezhu2012",
-        "KyraLengfeld",
-        "sreeramIfx"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Tests",
-        "area: Bluetooth Host",
-        "size: M"
       ]
     },
     {
@@ -46842,54 +48134,6 @@
     },
     {
       "type": "pr",
-      "id": 5878928367,
-      "number": 129870,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: sensor: nuvoton: add NPCM tachometer driver",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129870",
-      "author": "kevinwang821020",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-17T03:15:20Z",
-      "updatedAt": "2026-12-22T12:19:15Z",
-      "mergedAt": null,
-      "assignees": [
-        "MaureenHelm"
-      ],
-      "requestedReviewers": [
-        "avisconti",
-        "kartben",
-        "teburd",
-        "maxdog988",
-        "jeppenodgaard",
-        "MaureenHelm",
-        "yperess",
-        "sylvioalves",
-        "danieldegrasse",
-        "nordicjm",
-        "MulinChao",
-        "ubieda",
-        "keith-zephyr",
-        "ChiHuaL",
-        "tristan-google",
-        "asemjonovs",
-        "alvsun",
-        "TomChang19",
-        "amaoz123"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Sensors",
-        "area: Clock Control",
-        "area: Devicetree Binding",
-        "platform: Nuvoton NPCX",
-        "platform: Nuvoton NPCM",
-        "area: Boards/SoCs",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5834050340,
       "number": 129524,
       "repo": "zephyrproject-rtos/zephyr",
@@ -47131,43 +48375,6 @@
     },
     {
       "type": "pr",
-      "id": 5624336740,
-      "number": 128162,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: Classic: Isolate ACL and SCO connection completions",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128162",
-      "author": "lylezhu2012",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-03T10:09:30Z",
-      "updatedAt": "2026-12-22T12:13:46Z",
-      "mergedAt": null,
-      "assignees": [
-        "jhedberg"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "Thalley",
-        "cvinayak",
-        "sjanc",
-        "makeshi",
-        "MarkWangChinese",
-        "alxelax",
-        "KyraLengfeld",
-        "sreeramIfx",
-        "gzh-terry"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Tests",
-        "area: Bluetooth Host",
-        "area: Bluetooth Classic",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5665239680,
       "number": 128392,
       "repo": "zephyrproject-rtos/zephyr",
@@ -47248,65 +48455,6 @@
     },
     {
       "type": "pr",
-      "id": 4484398749,
-      "number": 118609,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: Classic: Support SCO voice over HCI feature",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118609",
-      "author": "lylezhu2012",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-09-09T11:32:28Z",
-      "updatedAt": "2026-12-22T12:12:12Z",
-      "mergedAt": null,
-      "assignees": [
-        "jhedberg"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "teburd",
-        "nashif",
-        "manuargue",
-        "henrikbrixandersen",
-        "Holt-Sun",
-        "chengkai15",
-        "cvinayak",
-        "bperseghetti",
-        "sjanc",
-        "makeshi",
-        "mmahadevan108",
-        "rugeGerritsen",
-        "JiafeiPan",
-        "zephyrbot",
-        "zejiang0jason",
-        "axelnxp",
-        "MarkWangChinese",
-        "alxelax",
-        "PetervdPerk-NXP",
-        "KyraLengfeld",
-        "sreeramIfx",
-        "HoZHel",
-        "MaochenWang1",
-        "lucien-nxp",
-        "gzh-terry",
-        "MerinMGeorge"
-      ],
-      "ciStatus": "pending",
-      "labels": [
-        "area: Bluetooth",
-        "area: Samples",
-        "platform: NXP",
-        "area: Tests",
-        "area: Bluetooth Host",
-        "area: Bluetooth HCI",
-        "area: Bluetooth ISO",
-        "area: Bluetooth Classic",
-        "Release",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5528212138,
       "number": 127388,
       "repo": "zephyrproject-rtos/zephyr",
@@ -47372,7 +48520,7 @@
         "tmon-nordic",
         "Cristib05"
       ],
-      "ciStatus": "pending",
+      "ciStatus": "failure",
       "labels": [
         "area: Networking",
         "area: USB",
@@ -47584,52 +48732,6 @@
         "DNM (manifest)",
         "Binary Blobs Modified",
         "size: S"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5828235603,
-      "number": 129506,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: counter: add the DesignWare APB RTC",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129506",
-      "author": "sudiiyengar-en",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-14T18:42:28Z",
-      "updatedAt": "2026-12-22T11:52:39Z",
-      "mergedAt": null,
-      "assignees": [
-        "nordic-krch"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "Holt-Sun",
-        "MaureenHelm",
-        "ehay64",
-        "sylvioalves",
-        "nordic-krch",
-        "VeijoPesonen",
-        "danieldegrasse",
-        "nordicjm",
-        "FelixWang47831",
-        "RupeshKumar-AlifSemi",
-        "AnttiKauppila",
-        "sudhir-alifsemi",
-        "silesh-alifsemi",
-        "petejohanson-adi"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Samples",
-        "area: Counter",
-        "area: Tests",
-        "area: Clock Control",
-        "area: Devicetree Binding",
-        "area: Boards/SoCs",
-        "platform: Alif Semiconductor",
-        "size: XL"
       ]
     },
     {
@@ -48402,35 +49504,6 @@
     },
     {
       "type": "pr",
-      "id": 5910474392,
-      "number": 130109,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "subsys: net: ip: mgmt: avoid slow logging on workqueue event drops",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130109",
-      "author": "djiatsaf-st",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-18T16:04:22Z",
-      "updatedAt": "2026-12-22T11:23:31Z",
-      "mergedAt": null,
-      "assignees": [
-        "jukkar",
-        "rlubos"
-      ],
-      "requestedReviewers": [
-        "jukkar",
-        "pdgendt",
-        "rlubos",
-        "maass-hamburg"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Networking",
-        "size: M"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 4705791768,
       "number": 121009,
       "repo": "zephyrproject-rtos/zephyr",
@@ -48992,54 +50065,6 @@
         "area: Bluetooth Host",
         "area: Bluetooth Classic",
         "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 3497737477,
-      "number": 106913,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: can: ti_mcan: initial support",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/106913",
-      "author": "natto1784",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-04-07T12:11:06Z",
-      "updatedAt": "2026-12-22T10:55:08Z",
-      "mergedAt": null,
-      "assignees": [
-        "henrikbrixandersen"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "carlocaione",
-        "npitre",
-        "henrikbrixandersen",
-        "alexanderwachter",
-        "bogdanovs",
-        "sylvioalves",
-        "martinjaeger",
-        "JiafeiPan",
-        "Kronosblaster",
-        "str4t0m",
-        "vaishnavachath",
-        "dnltz",
-        "jpanisbl",
-        "Sunil-Hegde",
-        "gramsay0",
-        "william-tang914",
-        "soumya-TI"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Tests",
-        "area: CAN",
-        "area: Devicetree Binding",
-        "area: ARM64",
-        "platform: TI K3",
-        "area: Boards/SoCs",
-        "size: L"
       ]
     },
     {
@@ -52683,36 +53708,6 @@
     },
     {
       "type": "pr",
-      "id": 5963476499,
-      "number": 130424,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "net: lib: coap: notify from the registration's interface",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130424",
-      "author": "serges147",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-21T23:46:04Z",
-      "updatedAt": "2026-12-22T08:50:04Z",
-      "mergedAt": null,
-      "assignees": [
-        "jukkar",
-        "rlubos"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "pdgendt",
-        "rlubos",
-        "maass-hamburg"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Networking",
-        "area: Tests",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5961444079,
       "number": 130391,
       "repo": "zephyrproject-rtos/zephyr",
@@ -53044,24 +54039,6 @@
         "area: Wi-Fi",
         "size: M"
       ]
-    },
-    {
-      "type": "pr",
-      "id": 5971352557,
-      "number": 130462,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: sdhc: stm32: support missing stm32l4 definitions",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130462",
-      "author": "ExaltZephyr",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-22T08:38:21Z",
-      "updatedAt": "2026-12-22T08:38:21Z",
-      "mergedAt": null,
-      "assignees": [],
-      "requestedReviewers": [],
-      "ciStatus": "failure",
-      "labels": []
     },
     {
       "type": "pr",
@@ -54844,40 +55821,6 @@
       "labels": [
         "size: XS",
         "area: Firmware"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5948375896,
-      "number": 130283,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "boards: waveshare: add ESP32-C5-MINI-KIT",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130283",
-      "author": "squid55",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-21T08:47:45Z",
-      "updatedAt": "2026-12-22T06:36:53Z",
-      "mergedAt": null,
-      "assignees": [
-        "hongquan-prog"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "uLipe",
-        "sylvioalves",
-        "LucasTambor",
-        "tmedicci",
-        "wmrsouza",
-        "nordicjm",
-        "raffarost"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "platform: ESP32",
-        "area: Boards/SoCs",
-        "platform: Waveshare",
-        "size: XL"
       ]
     },
     {
@@ -57631,55 +58574,6 @@
     },
     {
       "type": "pr",
-      "id": 5623852436,
-      "number": 128157,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Add support for gd32h73x_75x and the GD32H759I/H75EY-EVAL boards",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128157",
-      "author": "jianpingwu1",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-03T09:39:01Z",
-      "updatedAt": "2026-12-22T01:45:47Z",
-      "mergedAt": null,
-      "assignees": [
-        "soburi"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "soburi",
-        "ycsin",
-        "sylvioalves",
-        "gmarull",
-        "Albort12138",
-        "rghaddab",
-        "danieldegrasse",
-        "dcpleung",
-        "nordicjm",
-        "cameled",
-        "de-nordic",
-        "hongquan-prog",
-        "lucien-nxp"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Flash",
-        "area: Clock Control",
-        "area: Devicetree Binding",
-        "area: Interrupt Controller",
-        "manifest",
-        "manifest-hal_gigadevice",
-        "area: Pinctrl",
-        "platform: GD32",
-        "area: Boards/SoCs",
-        "area: Reset",
-        "ai-review",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 4531610654,
       "number": 119110,
       "repo": "zephyrproject-rtos/zephyr",
@@ -59029,43 +59923,6 @@
     },
     {
       "type": "pr",
-      "id": 5873266262,
-      "number": 129824,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: ieee802154: cc13xx_cc26xx: Extend the ACK wait for all L2s",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129824",
-      "author": "philljolly",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-16T20:11:24Z",
-      "updatedAt": "2026-12-21T23:47:00Z",
-      "mergedAt": null,
-      "assignees": [
-        "glneo",
-        "vaishnavachath",
-        "soumya-TI"
-      ],
-      "requestedReviewers": [
-        "jadonk",
-        "cfriedt",
-        "jukkar",
-        "glneo",
-        "bogdanovs",
-        "rlubos",
-        "Ayush1325",
-        "ankuns",
-        "jpanisbl",
-        "soumya-TI"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: IEEE 802.15.4",
-        "platform: TI SimpleLink",
-        "size: S"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5963364820,
       "number": 130421,
       "repo": "zephyrproject-rtos/zephyr",
@@ -60001,37 +60858,6 @@
     },
     {
       "type": "pr",
-      "id": 5928744518,
-      "number": 130206,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: net: nsos: implement shutdown",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130206",
-      "author": "benedekkupper",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-19T21:47:12Z",
-      "updatedAt": "2026-12-21T22:22:08Z",
-      "mergedAt": null,
-      "assignees": [
-        "jukkar",
-        "rlubos"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "jukkar",
-        "mniestroj",
-        "rlubos",
-        "maass-hamburg"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Networking",
-        "area: Tests",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5961074868,
       "number": 130388,
       "repo": "zephyrproject-rtos/zephyr",
@@ -60298,126 +61124,6 @@
         "area: Regulators",
         "platform: Infineon",
         "size: XS"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 4029452377,
-      "number": 113234,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "IRQ subsys Multi-Level interrupts for ESP32",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/113234",
-      "author": "marekmatej",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-07-10T12:52:03Z",
-      "updatedAt": "2026-12-21T21:09:07Z",
-      "mergedAt": null,
-      "assignees": [
-        "tejlmand"
-      ],
-      "requestedReviewers": [
-        "mbolivar",
-        "dbaluta",
-        "avisconti",
-        "kartben",
-        "teburd",
-        "mgielda",
-        "nashif",
-        "andyross",
-        "soburi",
-        "npitre",
-        "ceolin",
-        "fabiobaltieri",
-        "henrikbrixandersen",
-        "tpambor",
-        "jhol",
-        "thedjnK",
-        "ycsin",
-        "pdgendt",
-        "VynDragon",
-        "Holt-Sun",
-        "kgugala",
-        "jeppenodgaard",
-        "ithinuel",
-        "uLipe",
-        "MaureenHelm",
-        "ngphibang",
-        "jsbatch",
-        "tgorochowik",
-        "katsuster",
-        "yperess",
-        "alexanderwachter",
-        "lmajewski",
-        "jfischer-no",
-        "kylebonnici",
-        "simonguinot",
-        "roma-jam",
-        "nordic-krch",
-        "anangl",
-        "yvesll",
-        "martinjaeger",
-        "loicpoulain",
-        "fkokosinski",
-        "yangbolu1991",
-        "LucasTambor",
-        "mariopaja",
-        "danieldegrasse",
-        "str4t0m",
-        "dnltz",
-        "dcpleung",
-        "wmrsouza",
-        "nordicjm",
-        "TomasBarakNXP",
-        "AidenHu",
-        "MarkWangChinese",
-        "josuah",
-        "maass-hamburg",
-        "avolmat-st",
-        "ClaCodes",
-        "ubieda",
-        "iuliana-prodan",
-        "RuoshanShi",
-        "FelixWang47831",
-        "hongquan-prog",
-        "KATE-WANG-NXP",
-        "bjarki-andreasen",
-        "meijemac",
-        "lstnl",
-        "tristan-google",
-        "asemjonovs",
-        "rruuaanng",
-        "zacck",
-        "tmon-nordic",
-        "ZhaoxiangJin",
-        "mcuxted",
-        "AFOliveira",
-        "TomasGalbickaNXP",
-        "raffarost",
-        "william-tang914",
-        "lucien-nxp",
-        "Peterson-Brett"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: ADC",
-        "area: Build System",
-        "area: USB",
-        "area: Samples",
-        "area: RISCV",
-        "area: Tests",
-        "area: Architectures",
-        "area: CAN",
-        "platform: ESP32",
-        "area: Devicetree Binding",
-        "area: Interrupt Controller",
-        "manifest",
-        "manifest-hal_espressif",
-        "DNM (manifest)",
-        "area: Boards/SoCs",
-        "platforms: RISCV",
-        "area: Pulse IO",
-        "size: XL"
       ]
     },
     {
@@ -61854,56 +62560,6 @@
     },
     {
       "type": "pr",
-      "id": 4596177948,
-      "number": 119863,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Performance Event Subsystem for Zephyr",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119863",
-      "author": "wearyzen",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-09-21T21:12:51Z",
-      "updatedAt": "2026-12-21T19:30:16Z",
-      "mergedAt": null,
-      "assignees": [
-        "nashif"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "teburd",
-        "nashif",
-        "carlocaione",
-        "npitre",
-        "henrikbrixandersen",
-        "MaureenHelm",
-        "stephanosio",
-        "carlescufi",
-        "gmarull",
-        "JiafeiPan",
-        "zephyrbot",
-        "dcpleung",
-        "JarmouniA",
-        "iuliana-prodan",
-        "mrkhldn",
-        "peter-mitsis"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Samples",
-        "area: Debugging",
-        "area: Tests",
-        "area: Architectures",
-        "area: ARM64",
-        "area: Documentation Infrastructure",
-        "area: Benchmarks",
-        "area: MAINTAINER File",
-        "Release",
-        "ai-review",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5689134310,
       "number": 128478,
       "repo": "zephyrproject-rtos/zephyr",
@@ -63131,49 +63787,6 @@
         "area: Sockets",
         "Release",
         "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5713092818,
-      "number": 128671,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "soc: espressif: pm: Remove automatic pad hold on deep sleep",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128671",
-      "author": "raffarost",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-08T13:01:00Z",
-      "updatedAt": "2026-12-21T15:54:48Z",
-      "mergedAt": null,
-      "assignees": [
-        "sylvioalves"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "uLipe",
-        "marekmatej",
-        "gmarull",
-        "LucasTambor",
-        "tmedicci",
-        "dnltz",
-        "wmrsouza",
-        "nordicjm",
-        "iuliana-prodan",
-        "lucien-nxp"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: GPIO",
-        "area: Samples",
-        "DNM",
-        "platform: ESP32",
-        "area: Devicetree Binding",
-        "area: Pinctrl",
-        "area: Boards/SoCs",
-        "Release",
-        "size: L"
       ]
     },
     {
@@ -69633,50 +70246,6 @@
     },
     {
       "type": "pr",
-      "id": 5049680596,
-      "number": 123790,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Add CC2340R53 SoC and board variants",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123790",
-      "author": "LarsMorstadTI",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-10-28T11:26:04Z",
-      "updatedAt": "2026-12-21T08:31:29Z",
-      "mergedAt": null,
-      "assignees": [
-        "nordic-krch"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "glneo",
-        "Holt-Sun",
-        "bogdanovs",
-        "sylvioalves",
-        "nordic-krch",
-        "vaishnavachath",
-        "nordicjm",
-        "ssekar15",
-        "FelixWang47831",
-        "jpanisbl",
-        "d-philpot",
-        "Aman-Lachhiramka-ti"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Samples",
-        "area: Counter",
-        "platform: TI",
-        "manifest",
-        "manifest-hal_ti",
-        "platform: TI SimpleLink",
-        "area: Boards/SoCs",
-        "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5916791171,
       "number": 130164,
       "repo": "zephyrproject-rtos/zephyr",
@@ -69881,64 +70450,6 @@
       "labels": [
         "area: Networking",
         "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 4526436793,
-      "number": 119020,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "logging: Rework multi-domain logging and add IPC service frontend",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119020",
-      "author": "nordic-krch",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-09-14T12:39:47Z",
-      "updatedAt": "2026-12-21T08:22:13Z",
-      "mergedAt": null,
-      "assignees": [
-        "nordic-krch",
-        "dcpleung"
-      ],
-      "requestedReviewers": [
-        "d3zd3z",
-        "kartben",
-        "nashif",
-        "tpambor",
-        "kl-cruz",
-        "ithinuel",
-        "JordanYates",
-        "Vge0rge",
-        "sylvioalves",
-        "carlescufi",
-        "anangl",
-        "jakub-uC",
-        "ldab",
-        "dcpleung",
-        "nordicjm",
-        "nika-nordic",
-        "iuliana-prodan",
-        "bjarki-andreasen",
-        "lstnl",
-        "valeriosetti",
-        "magp-nordic",
-        "jaz1-nordic",
-        "tomi-font",
-        "mstasiaknordic"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Samples",
-        "area: Logging",
-        "area: Shell",
-        "platform: nRF",
-        "area: Tests",
-        "area: TF-M",
-        "area: Boards/SoCs",
-        "Release",
-        "AI-assisted",
-        "ai-review",
-        "size: XL"
       ]
     },
     {
@@ -71413,26 +71924,6 @@
       "isDraft": true,
       "createdAt": "2026-11-12T10:56:55Z",
       "updatedAt": "2026-12-21T07:01:38Z",
-      "mergedAt": null,
-      "assignees": [],
-      "requestedReviewers": [],
-      "ciStatus": null,
-      "labels": [
-        "In progress"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5276089184,
-      "number": 125612,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "tests: bluetooth: gatt: Test the database hash racing database changes",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125612",
-      "author": "jhedberg",
-      "state": "open",
-      "isDraft": true,
-      "createdAt": "2026-11-12T10:56:43Z",
-      "updatedAt": "2026-12-21T07:01:36Z",
       "mergedAt": null,
       "assignees": [],
       "requestedReviewers": [],
@@ -78865,40 +79356,6 @@
         "area: Bluetooth Host",
         "area: Bluetooth ISO",
         "size: XL"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 4873985109,
-      "number": 122351,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: adc: esp32: Add PM support",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122351",
-      "author": "raffarost",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-10-15T13:24:00Z",
-      "updatedAt": "2026-12-19T02:31:03Z",
-      "mergedAt": null,
-      "assignees": [
-        "sylvioalves"
-      ],
-      "requestedReviewers": [
-        "uLipe",
-        "jsbatch",
-        "marekmatej",
-        "anangl",
-        "LucasTambor",
-        "zephyrbot",
-        "tmedicci",
-        "wmrsouza",
-        "ZhaoxiangJin"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: ADC",
-        "platform: ESP32",
-        "size: L"
       ]
     },
     {
@@ -93137,56 +93594,6 @@
     },
     {
       "type": "pr",
-      "id": 2897357694,
-      "number": 97191,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "tests: Bluetooth: CAP: Handover sample test",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/97191",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": true,
-      "createdAt": "2025-10-08T12:55:09Z",
-      "updatedAt": "2026-12-17T09:05:18Z",
-      "mergedAt": null,
-      "assignees": [
-        "Thalley",
-        "aescolar"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "koffes",
-        "larsgk",
-        "jhedberg",
-        "Tronil",
-        "cvinayak",
-        "tejlmand",
-        "sjanc",
-        "carlescufi",
-        "fredrikdanebjer",
-        "asbjornsabo",
-        "alexsven",
-        "thoh-ot",
-        "erbr-ot",
-        "wopu-ot",
-        "ciascai",
-        "niym-ot",
-        "jthm-ot"
-      ],
-      "ciStatus": "failure",
-      "labels": [
-        "area: Bluetooth",
-        "area: Samples",
-        "area: Tests",
-        "area: Bluetooth Controller",
-        "area: Bluetooth Audio",
-        "platform: nRF BSIM",
-        "ai-review",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 3248234340,
       "number": 103543,
       "repo": "zephyrproject-rtos/zephyr",
@@ -95453,42 +95860,6 @@
     },
     {
       "type": "pr",
-      "id": 5874634065,
-      "number": 129849,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "drivers: dma: stm32: clear the bursts of a stream in direct mode",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129849",
-      "author": "benedekkupper",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-16T21:33:49Z",
-      "updatedAt": "2026-12-16T21:39:07Z",
-      "mergedAt": null,
-      "assignees": [
-        "erwango",
-        "mathieuchopstm"
-      ],
-      "requestedReviewers": [
-        "teburd",
-        "GeorgeCGV",
-        "erwango",
-        "etienne-lms",
-        "rgallaispou",
-        "gautierg-st",
-        "juickar",
-        "mcuxted",
-        "mathieuchopstm",
-        "djiatsaf-st"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: DMA",
-        "platform: STM32",
-        "size: S"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 5783473229,
       "number": 129194,
       "repo": "zephyrproject-rtos/zephyr",
@@ -96744,47 +97115,6 @@
         "area: Tests",
         "area: Video",
         "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5763501244,
-      "number": 129052,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "boards: mediatek: Genio EVK audio DSP targets and native SOF DMA bindings",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129052",
-      "author": "andrew-mtk",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-10T21:33:33Z",
-      "updatedAt": "2026-12-16T17:26:39Z",
-      "mergedAt": null,
-      "assignees": [
-        "aary-p"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "teburd",
-        "nashif",
-        "ycsin",
-        "sylvioalves",
-        "dcpleung",
-        "nordicjm",
-        "ffreimann-mtk",
-        "iuliana-prodan",
-        "hongquan-prog",
-        "mcuxted",
-        "aary-p"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: DMA",
-        "area: Devicetree Binding",
-        "area: Interrupt Controller",
-        "area: Boards/SoCs",
-        "Release",
-        "platform: MediaTek",
-        "size: XL"
       ]
     },
     {
@@ -98357,7 +98687,7 @@
         "MaochenWang1",
         "raffarost"
       ],
-      "ciStatus": "failure",
+      "ciStatus": null,
       "labels": [
         "area: Networking",
         "area: Tests",
@@ -103825,39 +104155,6 @@
     },
     {
       "type": "pr",
-      "id": 5013498530,
-      "number": 123522,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: GATT: Fix the database hash racing database changes",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123522",
-      "author": "jhedberg",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-10-26T07:09:17Z",
-      "updatedAt": "2026-12-15T13:17:34Z",
-      "mergedAt": null,
-      "assignees": [
-        "jhedberg"
-      ],
-      "requestedReviewers": [
-        "nashif",
-        "cvinayak",
-        "sjanc",
-        "hermabe",
-        "alxelax",
-        "lylezhu2012",
-        "KyraLengfeld"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: Bluetooth",
-        "area: Tests",
-        "area: Bluetooth Host",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 4252687763,
       "number": 115913,
       "repo": "zephyrproject-rtos/zephyr",
@@ -104413,38 +104710,6 @@
         "area: Tests",
         "Release",
         "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5840528164,
-      "number": 129560,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "modules: tf-m: nordic: dispatch the MRAMC IOCTL services",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129560",
-      "author": "rob-robinson-14",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-12-15T09:46:15Z",
-      "updatedAt": "2026-12-15T10:35:12Z",
-      "mergedAt": null,
-      "assignees": [
-        "d3zd3z",
-        "tomi-font"
-      ],
-      "requestedReviewers": [
-        "d3zd3z",
-        "tpambor",
-        "ithinuel",
-        "JordanYates",
-        "Vge0rge",
-        "valeriosetti",
-        "tomi-font"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: TF-M",
-        "size: S"
       ]
     },
     {
@@ -105871,62 +106136,6 @@
       "labels": [
         "area: Tests",
         "area: CAN",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
-      "id": 5467826244,
-      "number": 126876,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "boards: 01studio: add initial Canaan K230 / 01Studio CanMV-K230 support",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126876",
-      "author": "zevorn",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-11-24T07:16:32Z",
-      "updatedAt": "2026-12-15T04:37:50Z",
-      "mergedAt": null,
-      "assignees": [
-        "fkokosinski"
-      ],
-      "requestedReviewers": [
-        "mbolivar",
-        "kartben",
-        "teburd",
-        "mgielda",
-        "nashif",
-        "andyross",
-        "npitre",
-        "ycsin",
-        "VynDragon",
-        "kgugala",
-        "MaureenHelm",
-        "tgorochowik",
-        "katsuster",
-        "kylebonnici",
-        "stephanosio",
-        "sylvioalves",
-        "fkokosinski",
-        "dcpleung",
-        "nordicjm",
-        "maass-hamburg",
-        "hongquan-prog",
-        "meijemac",
-        "lstnl",
-        "rruuaanng",
-        "AFOliveira"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: UART",
-        "area: RISCV",
-        "area: Devicetree",
-        "area: Timer",
-        "area: Devicetree Binding",
-        "area: MAINTAINER File",
-        "area: Boards/SoCs",
-        "platforms: RISCV",
         "size: L"
       ]
     },
@@ -113622,41 +113831,6 @@
     },
     {
       "type": "pr",
-      "id": 4799644712,
-      "number": 121710,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "gpio: Unity builds and fast GPIO sample",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121710",
-      "author": "teburd",
-      "state": "open",
-      "isDraft": false,
-      "createdAt": "2026-10-09T11:13:55Z",
-      "updatedAt": "2026-12-11T16:55:58Z",
-      "mergedAt": null,
-      "assignees": [
-        "tejlmand"
-      ],
-      "requestedReviewers": [
-        "kartben",
-        "nashif",
-        "henrikbrixandersen",
-        "tejlmand",
-        "dnltz",
-        "nordicjm",
-        "JarmouniA",
-        "57300",
-        "mathieuchopstm"
-      ],
-      "ciStatus": null,
-      "labels": [
-        "area: GPIO",
-        "area: Build System",
-        "area: Samples",
-        "size: L"
-      ]
-    },
-    {
-      "type": "pr",
       "id": 4420358564,
       "number": 118088,
       "repo": "zephyrproject-rtos/zephyr",
@@ -114166,7 +114340,6 @@
         "stephanosio",
         "sylvioalves",
         "dcpleung",
-        "nordicjm",
         "wearyzen"
       ],
       "ciStatus": null,
@@ -142643,6 +142816,36 @@
     },
     {
       "type": "pr",
+      "id": 5485632677,
+      "number": 127008,
+      "repo": "zephyrproject-rtos/zephyr",
+      "title": "fs: deinitialize disk devices on unmount",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127008",
+      "author": "tka001-bot",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-25T05:17:51Z",
+      "updatedAt": "2026-11-25T11:01:22Z",
+      "mergedAt": null,
+      "assignees": [
+        "de-nordic"
+      ],
+      "requestedReviewers": [
+        "nashif",
+        "Laczen",
+        "rghaddab",
+        "de-nordic"
+      ],
+      "ciStatus": null,
+      "labels": [
+        "area: File System",
+        "area: Tests",
+        "AI-assisted",
+        "size: L"
+      ]
+    },
+    {
+      "type": "pr",
       "id": 5475147002,
       "number": 126950,
       "repo": "zephyrproject-rtos/zephyr",
@@ -149369,24 +149572,6 @@
         "platform: Microchip SAM",
         "platform: Microchip SAM MCU"
       ]
-    },
-    {
-      "type": "pr",
-      "id": 3883759723,
-      "number": 111511,
-      "repo": "zephyrproject-rtos/zephyr",
-      "title": "Bluetooth: BAP: BSNK: Shell: Auto-sync to broadcasts",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/111511",
-      "author": "Thalley",
-      "state": "open",
-      "isDraft": true,
-      "createdAt": "2026-06-17T13:15:11Z",
-      "updatedAt": "2026-11-12T15:35:51Z",
-      "mergedAt": null,
-      "assignees": [],
-      "requestedReviewers": [],
-      "ciStatus": null,
-      "labels": []
     },
     {
       "type": "pr",
