@@ -1,422 +1,416 @@
 {
-  "generatedAt": "2026-12-27T11:50:31.599Z",
+  "generatedAt": "2026-12-28T14:14:35.079Z",
   "ranges": [
     {
       "days": 30,
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-27",
-      "totalContributors": 1386,
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-28",
+      "totalContributors": 1377,
       "contributors": [
         {
-          "rank": 21,
+          "rank": 18,
           "login": "Holt-Sun",
           "name": "Holt Sun",
-          "contributions": 396
+          "contributions": 420
         },
         {
-          "rank": 24,
+          "rank": 22,
           "login": "ZhaoxiangJin",
           "name": "Zhaoxiang Jin",
-          "contributions": 339
+          "contributions": 360
         },
         {
           "rank": 29,
           "login": "hakehuang",
           "name": "hakehuang",
-          "contributions": 297
+          "contributions": 288
         },
         {
-          "rank": 33,
+          "rank": 32,
           "login": "butok",
           "name": "Andrej Butok",
-          "contributions": 276
+          "contributions": 263
         },
         {
-          "rank": 48,
+          "rank": 47,
           "login": "lucien-nxp",
           "name": "Lucien Zhao",
-          "contributions": 173
+          "contributions": 172
         },
         {
-          "rank": 55,
+          "rank": 54,
           "login": "zejiang0jason",
           "name": "zejiang0jason",
-          "contributions": 142
+          "contributions": 138
         },
         {
-          "rank": 65,
+          "rank": 63,
           "login": "ngphibang",
           "name": "Phi Bang Nguyen",
-          "contributions": 123
+          "contributions": 121
         },
         {
-          "rank": 72,
+          "rank": 74,
           "login": "ZhaoQiang-b45475",
           "name": "Qiang Zhao",
-          "contributions": 111
+          "contributions": 105
         },
         {
-          "rank": 80,
-          "login": "lylezhu2012",
-          "name": "Lyle Zhu",
-          "contributions": 103
-        },
-        {
-          "rank": 88,
+          "rank": 85,
           "login": "Albort12138",
           "name": "Albort12138",
-          "contributions": 97
+          "contributions": 96
         },
         {
-          "rank": 111,
+          "rank": 102,
+          "login": "lylezhu2012",
+          "name": "Lyle Zhu",
+          "contributions": 80
+        },
+        {
+          "rank": 107,
           "login": "iuliana-prodan",
           "name": "Iulia Prodan",
           "contributions": 77
         },
         {
-          "rank": 112,
+          "rank": 115,
           "login": "FelixWang47831",
           "name": "Felix Wang",
-          "contributions": 76
+          "contributions": 73
         },
         {
-          "rank": 129,
+          "rank": 116,
           "login": "axelnxp",
           "name": "Axel Le Bourhis",
-          "contributions": 65
+          "contributions": 72
         },
         {
-          "rank": 136,
+          "rank": 124,
+          "login": "yangbolu1991",
+          "name": "Yangbo Lu",
+          "contributions": 66
+        },
+        {
+          "rank": 131,
           "login": "mcuxted",
           "name": "Qiang",
           "contributions": 62
         },
         {
-          "rank": 140,
+          "rank": 136,
           "login": "KATE-WANG-NXP",
           "name": "KATE-WANG-NXP",
           "contributions": 60
         },
         {
-          "rank": 141,
-          "login": "yangbolu1991",
-          "name": "Yangbo Lu",
-          "contributions": 60
-        },
-        {
-          "rank": 143,
+          "rank": 154,
           "login": "NeilChen93",
           "name": "NeilChen93",
-          "contributions": 56
-        },
-        {
-          "rank": 153,
-          "login": "peterwangsz",
-          "name": "peterwangsz",
-          "contributions": 54
+          "contributions": 50
         },
         {
           "rank": 157,
-          "login": "MaochenWang1",
-          "name": "Maochen Wang",
-          "contributions": 51
+          "login": "peterwangsz",
+          "name": "peterwangsz",
+          "contributions": 50
         },
         {
-          "rank": 177,
+          "rank": 160,
+          "login": "MaochenWang1",
+          "name": "Maochen Wang",
+          "contributions": 49
+        },
+        {
+          "rank": 175,
           "login": "GaofengZhangNXP",
           "name": "GaofengZhangNXP",
           "contributions": 46
         },
         {
-          "rank": 206,
+          "rank": 214,
           "login": "yvesll",
           "name": "Yves W",
-          "contributions": 37
+          "contributions": 34
         },
         {
-          "rank": 225,
-          "login": "Liam-qk",
-          "name": "Liam-Li",
-          "contributions": 33
-        },
-        {
-          "rank": 249,
+          "rank": 241,
           "login": "gangli02",
           "name": "gangli02",
-          "contributions": 30
+          "contributions": 29
         },
         {
-          "rank": 261,
+          "rank": 245,
           "login": "yongxu-wang15",
           "name": "yongxu.wang",
           "contributions": 29
         },
         {
-          "rank": 289,
-          "login": "VitChmelarNXP",
-          "name": "VitChmelarNXP",
-          "contributions": 24
+          "rank": 258,
+          "login": "Liam-qk",
+          "name": "Liam-Li",
+          "contributions": 27
         },
         {
-          "rank": 307,
+          "rank": 295,
           "login": "George-Stefan",
           "name": "George Stefan",
           "contributions": 22
         },
         {
-          "rank": 341,
+          "rank": 311,
+          "login": "VitChmelarNXP",
+          "name": "VitChmelarNXP",
+          "contributions": 20
+        },
+        {
+          "rank": 328,
           "login": "xavraz",
           "name": "Xavier RAZAVET",
           "contributions": 19
         },
         {
-          "rank": 355,
+          "rank": 344,
           "login": "TomasBarakNXP",
           "name": "Tomas Barak",
           "contributions": 19
         },
         {
-          "rank": 358,
+          "rank": 350,
           "login": "AllenZhang-NXP",
           "name": "AllenZhang-NXP",
           "contributions": 18
         },
         {
-          "rank": 359,
+          "rank": 352,
           "login": "MarkWangChinese",
           "name": "Mark Wang",
           "contributions": 18
         },
         {
-          "rank": 360,
+          "rank": 353,
           "login": "biwenli",
           "name": "biwenli",
           "contributions": 18
         },
         {
-          "rank": 379,
+          "rank": 374,
           "login": "sumitbatra-nxp",
           "name": "Sumit Batra",
           "contributions": 17
         },
         {
-          "rank": 381,
+          "rank": 376,
           "login": "SuperHeroAbner",
           "name": "Abner Wang",
           "contributions": 17
         },
         {
-          "rank": 403,
+          "rank": 386,
           "login": "D-Veda",
           "name": "Dv Alan",
           "contributions": 16
         },
         {
-          "rank": 413,
+          "rank": 403,
           "login": "nngt88",
           "name": "nngt88",
           "contributions": 15
         },
         {
-          "rank": 416,
+          "rank": 408,
           "login": "PetrBuchtaNXP",
           "name": "PetrBuchtaNXP",
           "contributions": 15
         },
         {
-          "rank": 424,
+          "rank": 413,
           "login": "dbaluta",
           "name": "Daniel Baluta",
           "contributions": 15
         },
         {
-          "rank": 453,
-          "login": "yeaissa",
-          "name": "yeaissa",
-          "contributions": 13
-        },
-        {
-          "rank": 457,
+          "rank": 446,
           "login": "trunghieulenxp",
           "name": "trunghieulenxp",
           "contributions": 13
         },
         {
-          "rank": 462,
+          "rank": 449,
+          "login": "yeaissa",
+          "name": "yeaissa",
+          "contributions": 13
+        },
+        {
+          "rank": 453,
           "login": "jysalaun",
           "name": "jysalaun",
           "contributions": 13
         },
         {
-          "rank": 510,
+          "rank": 507,
           "login": "AndreHeinemans-NXP",
           "name": "André Heinemans",
           "contributions": 11
         },
         {
-          "rank": 540,
+          "rank": 533,
           "login": "PetervdPerk-NXP",
           "name": "Peter van der Perk",
           "contributions": 10
         },
         {
-          "rank": 577,
+          "rank": 585,
           "login": "JiafeiPan",
           "name": "Jiafei Pan",
-          "contributions": 9
+          "contributions": 8
         },
         {
-          "rank": 585,
-          "login": "william-tang914",
-          "name": "william-tang914",
-          "contributions": 9
-        },
-        {
-          "rank": 597,
+          "rank": 591,
           "login": "Rex-Chen-NXP",
           "name": "Rex-Chen-NXP",
           "contributions": 8
         },
         {
-          "rank": 621,
+          "rank": 592,
+          "login": "fengming-ye",
+          "name": "fengming-ye",
+          "contributions": 8
+        },
+        {
+          "rank": 599,
           "login": "PatrikNemethNXP",
           "name": "PatrikNemethNXP",
           "contributions": 8
         },
         {
-          "rank": 657,
+          "rank": 609,
+          "login": "william-tang914",
+          "name": "william-tang914",
+          "contributions": 8
+        },
+        {
+          "rank": 633,
           "login": "CC0918",
           "name": "CC0918",
           "contributions": 7
         },
         {
-          "rank": 673,
+          "rank": 672,
           "login": "LaurentiuM1234",
           "name": "Laurentiu Mihalcea",
           "contributions": 6
         },
         {
-          "rank": 681,
-          "login": "fengming-ye",
-          "name": "fengming-ye",
-          "contributions": 6
-        },
-        {
-          "rank": 708,
+          "rank": 707,
           "login": "CanWang001",
           "name": "CanWang001",
           "contributions": 6
         },
         {
-          "rank": 737,
+          "rank": 739,
           "login": "Qingling-Wu",
           "name": "Qingling-Wu",
           "contributions": 5
         },
         {
-          "rank": 743,
+          "rank": 744,
           "login": "TomasGalbickaNXP",
           "name": "Tomas Galbicka",
           "contributions": 5
         },
         {
-          "rank": 844,
+          "rank": 828,
+          "login": "Dat-NguyenDuy",
+          "name": "Dat Nguyen Duy",
+          "contributions": 4
+        },
+        {
+          "rank": 836,
           "login": "VitekST",
           "name": "Vít Staniček",
           "contributions": 4
         },
         {
-          "rank": 891,
-          "login": "Cristib05",
-          "name": "Cristian Bulacu",
-          "contributions": 3
-        },
-        {
-          "rank": 933,
+          "rank": 882,
           "login": "asellaminxp",
           "name": "asellaminxp",
           "contributions": 3
         },
         {
-          "rank": 957,
-          "login": "Dat-NguyenDuy",
-          "name": "Dat Nguyen Duy",
+          "rank": 883,
+          "login": "Cristib05",
+          "name": "Cristian Bulacu",
           "contributions": 3
         },
         {
-          "rank": 963,
+          "rank": 937,
           "login": "dpiskula-nxp",
           "name": "David Piškula",
           "contributions": 3
         },
         {
-          "rank": 983,
+          "rank": 965,
           "login": "EvaKlejmova",
           "name": "EvaKlejmova",
           "contributions": 3
         },
         {
-          "rank": 1022,
-          "login": "RuoshanShi",
-          "name": "RuoshanShi",
-          "contributions": 2
-        },
-        {
-          "rank": 1031,
-          "login": "makeshi",
-          "name": "makeshi",
-          "contributions": 2
-        },
-        {
-          "rank": 1048,
-          "login": "sanjay-yadav-nxp",
-          "name": "Sanjay Yadav",
-          "contributions": 2
-        },
-        {
-          "rank": 1065,
-          "login": "Zhiqiang-Hou",
-          "name": "Zhiqiang-Hou",
-          "contributions": 2
-        },
-        {
-          "rank": 1076,
+          "rank": 1002,
           "login": "andreicatalin-ilie-nxp",
           "name": "Andrei Catalin Ilie",
           "contributions": 2
         },
         {
-          "rank": 1099,
+          "rank": 1015,
+          "login": "RuoshanShi",
+          "name": "RuoshanShi",
+          "contributions": 2
+        },
+        {
+          "rank": 1025,
           "login": "ChangNice",
           "name": "ChangNice",
           "contributions": 2
         },
         {
-          "rank": 1122,
-          "login": "nxf58150",
-          "name": "Hui Bai",
+          "rank": 1038,
+          "login": "sanjay-yadav-nxp",
+          "name": "Sanjay Yadav",
           "contributions": 2
         },
         {
-          "rank": 1233,
+          "rank": 1054,
+          "login": "Zhiqiang-Hou",
+          "name": "Zhiqiang-Hou",
+          "contributions": 2
+        },
+        {
+          "rank": 1100,
+          "login": "makeshi",
+          "name": "makeshi",
+          "contributions": 2
+        },
+        {
+          "rank": 1231,
           "login": "nicusorcitu",
           "name": "nicusorcitu",
           "contributions": 1
         },
         {
-          "rank": 1242,
+          "rank": 1235,
           "login": "VitSolcikNXP",
           "name": "VitSolcikNXP",
           "contributions": 1
         },
         {
-          "rank": 1247,
+          "rank": 1238,
           "login": "MichalPrincNXP",
           "name": "Michal Princ",
           "contributions": 1
         },
         {
-          "rank": 1381,
+          "rank": 1370,
           "login": "abhinavnxp",
           "name": "Abhinav Kulkarni",
           "contributions": 1
@@ -425,33 +419,33 @@
     },
     {
       "days": 90,
-      "startDate": "2026-09-28",
-      "endDate": "2026-12-27",
-      "totalContributors": 2073,
+      "startDate": "2026-09-29",
+      "endDate": "2026-12-28",
+      "totalContributors": 2068,
       "contributors": [
         {
-          "rank": 17,
+          "rank": 16,
           "login": "ZhaoxiangJin",
           "name": "Zhaoxiang Jin",
-          "contributions": 1590
+          "contributions": 1619
         },
         {
           "rank": 26,
           "login": "lucien-nxp",
           "name": "Lucien Zhao",
-          "contributions": 1088
+          "contributions": 1086
         },
         {
-          "rank": 30,
-          "login": "hakehuang",
-          "name": "hakehuang",
-          "contributions": 921
+          "rank": 31,
+          "login": "Holt-Sun",
+          "name": "Holt Sun",
+          "contributions": 914
         },
         {
           "rank": 32,
-          "login": "Holt-Sun",
-          "name": "Holt Sun",
-          "contributions": 879
+          "login": "hakehuang",
+          "name": "hakehuang",
+          "contributions": 907
         },
         {
           "rank": 38,
@@ -463,13 +457,7 @@
           "rank": 47,
           "login": "zejiang0jason",
           "name": "zejiang0jason",
-          "contributions": 556
-        },
-        {
-          "rank": 53,
-          "login": "lylezhu2012",
-          "name": "Lyle Zhu",
-          "contributions": 500
+          "contributions": 547
         },
         {
           "rank": 55,
@@ -479,54 +467,60 @@
         },
         {
           "rank": 60,
+          "login": "lylezhu2012",
+          "name": "Lyle Zhu",
+          "contributions": 455
+        },
+        {
+          "rank": 71,
           "login": "ngphibang",
           "name": "Phi Bang Nguyen",
-          "contributions": 474
+          "contributions": 401
         },
         {
-          "rank": 91,
+          "rank": 93,
           "login": "iuliana-prodan",
           "name": "Iulia Prodan",
-          "contributions": 309
+          "contributions": 301
         },
         {
-          "rank": 99,
+          "rank": 97,
           "login": "Albort12138",
           "name": "Albort12138",
           "contributions": 284
         },
         {
-          "rank": 118,
+          "rank": 119,
           "login": "KATE-WANG-NXP",
           "name": "KATE-WANG-NXP",
           "contributions": 243
         },
         {
-          "rank": 125,
+          "rank": 127,
           "login": "ZhaoQiang-b45475",
           "name": "Qiang Zhao",
-          "contributions": 211
+          "contributions": 206
         },
         {
-          "rank": 152,
+          "rank": 153,
           "login": "yvesll",
           "name": "Yves W",
-          "contributions": 160
+          "contributions": 156
+        },
+        {
+          "rank": 159,
+          "login": "yangbolu1991",
+          "name": "Yangbo Lu",
+          "contributions": 150
         },
         {
           "rank": 167,
-          "login": "yangbolu1991",
-          "name": "Yangbo Lu",
-          "contributions": 147
-        },
-        {
-          "rank": 171,
           "login": "NeilChen93",
           "name": "NeilChen93",
           "contributions": 144
         },
         {
-          "rank": 176,
+          "rank": 173,
           "login": "TomasBarakNXP",
           "name": "Tomas Barak",
           "contributions": 138
@@ -538,139 +532,139 @@
           "contributions": 131
         },
         {
-          "rank": 194,
+          "rank": 187,
           "login": "axelnxp",
           "name": "Axel Le Bourhis",
-          "contributions": 125
+          "contributions": 130
         },
         {
-          "rank": 211,
+          "rank": 207,
           "login": "mcuxted",
           "name": "Qiang",
-          "contributions": 116
+          "contributions": 115
         },
         {
           "rank": 220,
-          "login": "gangli02",
-          "name": "gangli02",
-          "contributions": 112
-        },
-        {
-          "rank": 227,
           "login": "GaofengZhangNXP",
           "name": "GaofengZhangNXP",
-          "contributions": 108
+          "contributions": 107
         },
         {
-          "rank": 273,
-          "login": "peterwangsz",
-          "name": "peterwangsz",
-          "contributions": 84
+          "rank": 260,
+          "login": "gangli02",
+          "name": "gangli02",
+          "contributions": 88
         },
         {
-          "rank": 277,
+          "rank": 276,
           "login": "jysalaun",
           "name": "jysalaun",
           "contributions": 81
         },
         {
-          "rank": 290,
+          "rank": 297,
+          "login": "peterwangsz",
+          "name": "peterwangsz",
+          "contributions": 74
+        },
+        {
+          "rank": 299,
           "login": "MarkWangChinese",
           "name": "Mark Wang",
-          "contributions": 76
+          "contributions": 73
         },
         {
-          "rank": 295,
-          "login": "Rex-Chen-NXP",
-          "name": "Rex-Chen-NXP",
-          "contributions": 75
-        },
-        {
-          "rank": 321,
+          "rank": 316,
           "login": "TomasGalbickaNXP",
           "name": "Tomas Galbicka",
           "contributions": 68
         },
         {
-          "rank": 352,
+          "rank": 336,
+          "login": "Rex-Chen-NXP",
+          "name": "Rex-Chen-NXP",
+          "contributions": 63
+        },
+        {
+          "rank": 362,
           "login": "xavraz",
           "name": "Xavier RAZAVET",
-          "contributions": 59
+          "contributions": 56
         },
         {
-          "rank": 360,
+          "rank": 372,
           "login": "George-Stefan",
           "name": "George Stefan",
-          "contributions": 57
+          "contributions": 54
         },
         {
-          "rank": 381,
+          "rank": 380,
           "login": "SuperHeroAbner",
           "name": "Abner Wang",
           "contributions": 52
         },
         {
-          "rank": 385,
-          "login": "JiafeiPan",
-          "name": "Jiafei Pan",
-          "contributions": 51
-        },
-        {
-          "rank": 405,
+          "rank": 402,
           "login": "asellaminxp",
           "name": "asellaminxp",
           "contributions": 47
         },
         {
-          "rank": 420,
+          "rank": 415,
           "login": "LaurentiuM1234",
           "name": "Laurentiu Mihalcea",
           "contributions": 45
         },
         {
-          "rank": 428,
+          "rank": 425,
           "login": "makeshi",
           "name": "makeshi",
           "contributions": 44
         },
         {
-          "rank": 435,
+          "rank": 437,
+          "login": "JiafeiPan",
+          "name": "Jiafei Pan",
+          "contributions": 42
+        },
+        {
+          "rank": 440,
           "login": "CC0918",
           "name": "CC0918",
           "contributions": 42
         },
         {
-          "rank": 466,
-          "login": "yongxu-wang15",
-          "name": "yongxu.wang",
-          "contributions": 39
-        },
-        {
-          "rank": 470,
+          "rank": 463,
           "login": "VitChmelarNXP",
           "name": "VitChmelarNXP",
           "contributions": 38
         },
         {
-          "rank": 481,
+          "rank": 474,
           "login": "D-Veda",
           "name": "Dv Alan",
           "contributions": 37
         },
         {
-          "rank": 508,
+          "rank": 503,
           "login": "CanWang001",
           "name": "CanWang001",
           "contributions": 34
         },
         {
-          "rank": 518,
+          "rank": 504,
           "login": "Liam-qk",
           "name": "Liam-Li",
           "contributions": 34
         },
         {
-          "rank": 546,
+          "rank": 513,
+          "login": "yongxu-wang15",
+          "name": "yongxu.wang",
+          "contributions": 33
+        },
+        {
+          "rank": 545,
           "login": "AllenZhang-NXP",
           "name": "AllenZhang-NXP",
           "contributions": 30
@@ -682,217 +676,211 @@
           "contributions": 30
         },
         {
-          "rank": 576,
+          "rank": 575,
           "login": "PetrBuchtaNXP",
           "name": "PetrBuchtaNXP",
           "contributions": 28
         },
         {
-          "rank": 592,
+          "rank": 593,
           "login": "MichalPrincNXP",
           "name": "Michal Princ",
           "contributions": 26
         },
         {
-          "rank": 649,
+          "rank": 641,
           "login": "VitekST",
           "name": "Vít Staniček",
           "contributions": 23
         },
         {
-          "rank": 705,
+          "rank": 703,
           "login": "Qingling-Wu",
           "name": "Qingling-Wu",
           "contributions": 20
         },
         {
           "rank": 706,
-          "login": "trunghieulenxp",
-          "name": "trunghieulenxp",
-          "contributions": 20
-        },
-        {
-          "rank": 710,
           "login": "sumitbatra-nxp",
           "name": "Sumit Batra",
           "contributions": 20
         },
         {
-          "rank": 722,
-          "login": "RuoshanShi",
-          "name": "RuoshanShi",
+          "rank": 714,
+          "login": "trunghieulenxp",
+          "name": "trunghieulenxp",
           "contributions": 19
         },
         {
-          "rank": 732,
+          "rank": 721,
           "login": "PetervdPerk-NXP",
           "name": "Peter van der Perk",
           "contributions": 19
         },
         {
-          "rank": 784,
+          "rank": 762,
+          "login": "RuoshanShi",
+          "name": "RuoshanShi",
+          "contributions": 17
+        },
+        {
+          "rank": 791,
+          "login": "dbaluta",
+          "name": "Daniel Baluta",
+          "contributions": 16
+        },
+        {
+          "rank": 795,
           "login": "EvaKlejmova",
           "name": "EvaKlejmova",
           "contributions": 16
         },
         {
           "rank": 813,
-          "login": "dbaluta",
-          "name": "Daniel Baluta",
-          "contributions": 16
-        },
-        {
-          "rank": 824,
           "login": "william-tang914",
           "name": "william-tang914",
           "contributions": 15
         },
         {
-          "rank": 827,
+          "rank": 815,
           "login": "nngt88",
           "name": "nngt88",
           "contributions": 15
         },
         {
-          "rank": 854,
+          "rank": 843,
           "login": "nxf58150",
           "name": "Hui Bai",
           "contributions": 14
         },
         {
-          "rank": 856,
+          "rank": 847,
           "login": "yeaissa",
           "name": "yeaissa",
           "contributions": 14
         },
         {
-          "rank": 867,
+          "rank": 860,
           "login": "Zhiqiang-Hou",
           "name": "Zhiqiang-Hou",
           "contributions": 14
         },
         {
-          "rank": 881,
+          "rank": 872,
           "login": "PatrikNemethNXP",
           "name": "PatrikNemethNXP",
           "contributions": 13
         },
         {
-          "rank": 923,
+          "rank": 916,
           "login": "JA-NXP",
           "name": "jamelnxp",
           "contributions": 12
         },
         {
-          "rank": 965,
+          "rank": 957,
           "login": "AndreHeinemans-NXP",
           "name": "André Heinemans",
           "contributions": 11
         },
         {
-          "rank": 966,
+          "rank": 958,
           "login": "ChangNice",
           "name": "ChangNice",
           "contributions": 11
         },
         {
-          "rank": 967,
+          "rank": 975,
           "login": "Cristib05",
           "name": "Cristian Bulacu",
           "contributions": 11
         },
         {
-          "rank": 988,
+          "rank": 1000,
           "login": "LuisC-NXP",
           "name": "LuisC-NXP",
           "contributions": 10
         },
         {
-          "rank": 1001,
+          "rank": 1002,
           "login": "andreicatalin-ilie-nxp",
           "name": "Andrei Catalin Ilie",
           "contributions": 10
         },
         {
-          "rank": 1227,
+          "rank": 1093,
+          "login": "fengming-ye",
+          "name": "fengming-ye",
+          "contributions": 8
+        },
+        {
+          "rank": 1223,
           "login": "michal-chvatal",
           "name": "michal-chvatal",
           "contributions": 6
         },
         {
-          "rank": 1274,
-          "login": "fengming-ye",
-          "name": "fengming-ye",
-          "contributions": 6
-        },
-        {
-          "rank": 1327,
+          "rank": 1314,
           "login": "nicusorcitu",
           "name": "nicusorcitu",
           "contributions": 5
         },
         {
-          "rank": 1351,
+          "rank": 1344,
           "login": "stanislav-poboril",
           "name": "stanislav-poboril",
           "contributions": 5
         },
         {
-          "rank": 1379,
+          "rank": 1368,
           "login": "aleguka",
           "name": "Alejandra Guzman",
           "contributions": 5
         },
         {
-          "rank": 1404,
-          "login": "Dat-NguyenDuy",
-          "name": "Dat Nguyen Duy",
-          "contributions": 5
-        },
-        {
-          "rank": 1446,
+          "rank": 1389,
           "login": "LiLongNXP",
           "name": "LiLongNXP",
           "contributions": 4
         },
         {
-          "rank": 1455,
+          "rank": 1440,
           "login": "dpiskula-nxp",
           "name": "David Piškula",
           "contributions": 4
         },
         {
-          "rank": 1550,
-          "login": "sanjay-yadav-nxp",
-          "name": "Sanjay Yadav",
-          "contributions": 3
+          "rank": 1508,
+          "login": "Dat-NguyenDuy",
+          "name": "Dat Nguyen Duy",
+          "contributions": 4
         },
         {
-          "rank": 1576,
+          "rank": 1513,
           "login": "NGExplorer",
           "name": "Nilam Gaikwad",
           "contributions": 3
         },
         {
-          "rank": 1581,
+          "rank": 1525,
           "login": "smudrik",
           "name": "smudrik",
           "contributions": 3
         },
         {
-          "rank": 1631,
+          "rank": 1549,
           "login": "VitSolcikNXP",
           "name": "VitSolcikNXP",
           "contributions": 3
         },
         {
-          "rank": 1828,
-          "login": "AidenHu",
-          "name": "Aiden Hu",
-          "contributions": 2
+          "rank": 1551,
+          "login": "sanjay-yadav-nxp",
+          "name": "Sanjay Yadav",
+          "contributions": 3
         },
         {
-          "rank": 1951,
+          "rank": 1948,
           "login": "manuargue",
           "name": "Manuel Argüelles",
           "contributions": 1
@@ -904,7 +892,7 @@
           "contributions": 1
         },
         {
-          "rank": 2054,
+          "rank": 2050,
           "login": "abhinavnxp",
           "name": "Abhinav Kulkarni",
           "contributions": 1
@@ -913,21 +901,21 @@
     },
     {
       "days": 365,
-      "startDate": "2025-12-27",
-      "endDate": "2026-12-27",
-      "totalContributors": 3631,
+      "startDate": "2025-12-28",
+      "endDate": "2026-12-28",
+      "totalContributors": 3640,
       "contributors": [
         {
           "rank": 19,
           "login": "ZhaoxiangJin",
           "name": "Zhaoxiang Jin",
-          "contributions": 4677
+          "contributions": 4687
         },
         {
           "rank": 28,
           "login": "Holt-Sun",
           "name": "Holt Sun",
-          "contributions": 3258
+          "contributions": 3305
         },
         {
           "rank": 29,
@@ -948,7 +936,7 @@
           "contributions": 2223
         },
         {
-          "rank": 41,
+          "rank": 42,
           "login": "lylezhu2012",
           "name": "Lyle Zhu",
           "contributions": 2196
@@ -972,7 +960,7 @@
           "contributions": 1538
         },
         {
-          "rank": 75,
+          "rank": 76,
           "login": "KATE-WANG-NXP",
           "name": "KATE-WANG-NXP",
           "contributions": 1234
@@ -1017,7 +1005,7 @@
           "rank": 130,
           "login": "yangbolu1991",
           "name": "Yangbo Lu",
-          "contributions": 704
+          "contributions": 710
         },
         {
           "rank": 133,
@@ -1032,13 +1020,13 @@
           "contributions": 647
         },
         {
-          "rank": 151,
+          "rank": 149,
           "login": "axelnxp",
           "name": "Axel Le Bourhis",
-          "contributions": 599
+          "contributions": 606
         },
         {
-          "rank": 167,
+          "rank": 168,
           "login": "MarkWangChinese",
           "name": "Mark Wang",
           "contributions": 552
@@ -1140,7 +1128,7 @@
           "contributions": 236
         },
         {
-          "rank": 307,
+          "rank": 306,
           "login": "CC0918",
           "name": "CC0918",
           "contributions": 229
@@ -1152,43 +1140,43 @@
           "contributions": 221
         },
         {
-          "rank": 324,
+          "rank": 321,
           "login": "Dat-NguyenDuy",
           "name": "Dat Nguyen Duy",
-          "contributions": 216
+          "contributions": 217
         },
         {
           "rank": 338,
+          "login": "fengming-ye",
+          "name": "fengming-ye",
+          "contributions": 203
+        },
+        {
+          "rank": 339,
           "login": "RuoshanShi",
           "name": "RuoshanShi",
           "contributions": 203
         },
         {
-          "rank": 340,
-          "login": "fengming-ye",
-          "name": "fengming-ye",
-          "contributions": 201
-        },
-        {
-          "rank": 346,
+          "rank": 349,
           "login": "PetervdPerk-NXP",
           "name": "Peter van der Perk",
-          "contributions": 198
+          "contributions": 197
         },
         {
-          "rank": 354,
+          "rank": 355,
           "login": "jysalaun",
           "name": "jysalaun",
           "contributions": 194
         },
         {
-          "rank": 373,
+          "rank": 374,
           "login": "George-Stefan",
           "name": "George Stefan",
           "contributions": 182
         },
         {
-          "rank": 378,
+          "rank": 375,
           "login": "william-tang914",
           "name": "william-tang914",
           "contributions": 181
@@ -1212,7 +1200,7 @@
           "contributions": 159
         },
         {
-          "rank": 420,
+          "rank": 421,
           "login": "sumitbatra-nxp",
           "name": "Sumit Batra",
           "contributions": 155
@@ -1242,31 +1230,31 @@
           "contributions": 144
         },
         {
-          "rank": 449,
+          "rank": 451,
           "login": "Rex-Chen-NXP",
           "name": "Rex-Chen-NXP",
           "contributions": 140
         },
         {
-          "rank": 451,
+          "rank": 453,
           "login": "Qingling-Wu",
           "name": "Qingling-Wu",
           "contributions": 139
         },
         {
-          "rank": 455,
+          "rank": 458,
           "login": "waqar-tahir",
           "name": "Waqar Tahir",
           "contributions": 138
         },
         {
-          "rank": 463,
+          "rank": 464,
           "login": "biwenli",
           "name": "biwenli",
           "contributions": 136
         },
         {
-          "rank": 470,
+          "rank": 469,
           "login": "dbaluta",
           "name": "Daniel Baluta",
           "contributions": 135
@@ -1284,13 +1272,13 @@
           "contributions": 110
         },
         {
-          "rank": 551,
+          "rank": 550,
           "login": "xavraz",
           "name": "Xavier RAZAVET",
           "contributions": 107
         },
         {
-          "rank": 571,
+          "rank": 569,
           "login": "Liam-qk",
           "name": "Liam-Li",
           "contributions": 102
@@ -1302,85 +1290,85 @@
           "contributions": 97
         },
         {
-          "rank": 626,
+          "rank": 624,
           "login": "haduongquang",
           "name": "Ha Duong Quang",
           "contributions": 90
         },
         {
           "rank": 652,
-          "login": "ChangNice",
-          "name": "ChangNice",
-          "contributions": 84
-        },
-        {
-          "rank": 661,
           "login": "EvaKlejmova",
           "name": "EvaKlejmova",
           "contributions": 84
         },
         {
-          "rank": 679,
+          "rank": 653,
+          "login": "ChangNice",
+          "name": "ChangNice",
+          "contributions": 84
+        },
+        {
+          "rank": 681,
           "login": "stanislav-poboril",
           "name": "stanislav-poboril",
           "contributions": 79
         },
         {
-          "rank": 721,
+          "rank": 723,
           "login": "michal-chvatal",
           "name": "michal-chvatal",
           "contributions": 72
         },
         {
-          "rank": 740,
+          "rank": 739,
           "login": "michal-smola",
           "name": "Michal Smola",
           "contributions": 67
         },
         {
-          "rank": 823,
+          "rank": 824,
           "login": "VitSolcikNXP",
           "name": "VitSolcikNXP",
           "contributions": 55
         },
         {
-          "rank": 833,
+          "rank": 834,
           "login": "nngt88",
           "name": "nngt88",
           "contributions": 54
         },
         {
-          "rank": 904,
+          "rank": 903,
           "login": "PatrikNemethNXP",
           "name": "PatrikNemethNXP",
           "contributions": 47
         },
         {
-          "rank": 922,
+          "rank": 919,
           "login": "davidmissael",
           "name": "David Maciel",
           "contributions": 46
         },
         {
-          "rank": 967,
+          "rank": 976,
           "login": "VitChmelarNXP",
           "name": "VitChmelarNXP",
           "contributions": 42
         },
         {
-          "rank": 991,
+          "rank": 990,
           "login": "GLegoupil",
           "name": "Guillaume Legoupil",
           "contributions": 40
         },
         {
-          "rank": 1011,
+          "rank": 1013,
           "login": "ChayGuo",
           "name": "Chay Guo",
           "contributions": 39
         },
         {
-          "rank": 1021,
+          "rank": 1032,
           "login": "JA-NXP",
           "name": "jamelnxp",
           "contributions": 38
@@ -1398,91 +1386,91 @@
           "contributions": 27
         },
         {
-          "rank": 1278,
+          "rank": 1281,
           "login": "NGExplorer",
           "name": "Nilam Gaikwad",
           "contributions": 24
         },
         {
-          "rank": 1381,
+          "rank": 1392,
           "login": "JairGudino",
           "name": "JairGudino",
           "contributions": 21
         },
         {
-          "rank": 1437,
-          "login": "sanjay-yadav-nxp",
-          "name": "Sanjay Yadav",
-          "contributions": 19
-        },
-        {
-          "rank": 1448,
+          "rank": 1426,
           "login": "LuisC-NXP",
           "name": "LuisC-NXP",
           "contributions": 19
         },
         {
-          "rank": 1463,
+          "rank": 1436,
+          "login": "sanjay-yadav-nxp",
+          "name": "Sanjay Yadav",
+          "contributions": 19
+        },
+        {
+          "rank": 1491,
           "login": "abhinavnxp",
           "name": "Abhinav Kulkarni",
           "contributions": 18
         },
         {
-          "rank": 1549,
+          "rank": 1552,
           "login": "andrei-menzopol",
           "name": "andrei-menzopol",
           "contributions": 16
         },
         {
-          "rank": 1708,
+          "rank": 1740,
           "login": "nxf91057",
           "name": "nxf91057",
           "contributions": 13
         },
         {
-          "rank": 1868,
+          "rank": 1872,
           "login": "nicusorcitu",
           "name": "nicusorcitu",
           "contributions": 10
         },
         {
-          "rank": 1956,
+          "rank": 1959,
           "login": "andreicatalin-ilie-nxp",
           "name": "Andrei Catalin Ilie",
           "contributions": 10
         },
         {
-          "rank": 1995,
+          "rank": 1996,
           "login": "smudrik",
           "name": "smudrik",
           "contributions": 9
         },
         {
-          "rank": 2005,
+          "rank": 2014,
           "login": "martin-martincek",
           "name": "Martin Martincek",
           "contributions": 9
         },
         {
-          "rank": 2016,
+          "rank": 2018,
           "login": "xinyu0322",
           "name": "xinyu",
           "contributions": 9
         },
         {
-          "rank": 2020,
+          "rank": 2024,
           "login": "XChunlei",
           "name": "chunlei",
           "contributions": 9
         },
         {
-          "rank": 2134,
+          "rank": 2135,
           "login": "aleguka",
           "name": "Alejandra Guzman",
           "contributions": 8
         },
         {
-          "rank": 2422,
+          "rank": 2424,
           "login": "Sohan-kr",
           "name": "Sohan Kumar",
           "contributions": 5
@@ -1494,49 +1482,49 @@
           "contributions": 5
         },
         {
-          "rank": 3167,
+          "rank": 3182,
           "login": "ruchi393",
           "name": "Ruchika Gupta",
           "contributions": 2
         },
         {
-          "rank": 3330,
+          "rank": 3321,
           "login": "Raymond0225",
           "name": "Raymond Lei",
           "contributions": 1
         },
         {
-          "rank": 3355,
-          "login": "singhbhoopesh",
-          "name": "Bhoopesh Singh",
-          "contributions": 1
-        },
-        {
-          "rank": 3358,
+          "rank": 3340,
           "login": "alexandru-porosanu-nxp",
           "name": "alexandru-porosanu-nxp",
           "contributions": 1
         },
         {
-          "rank": 3429,
+          "rank": 3346,
+          "login": "singhbhoopesh",
+          "name": "Bhoopesh Singh",
+          "contributions": 1
+        },
+        {
+          "rank": 3431,
           "login": "anaGrad",
           "name": "anaGrad",
           "contributions": 1
         },
         {
-          "rank": 3471,
+          "rank": 3436,
           "login": "tunguyen4585",
           "name": "Tu Nguyen Van",
           "contributions": 1
         },
         {
-          "rank": 3541,
+          "rank": 3520,
           "login": "EmilioCBen",
           "name": "EmilioCBen",
           "contributions": 1
         },
         {
-          "rank": 3610,
+          "rank": 3613,
           "login": "jerryyang35",
           "name": "jerryyang35",
           "contributions": 1
